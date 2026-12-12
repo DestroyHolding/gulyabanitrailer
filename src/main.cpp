@@ -69,7 +69,7 @@ int main(int argc, char** argv) {
     setLanguage(cfg.lang);
     {
         App app; app.r.init(); app.applyWindow();
-        app.tAct = -2; app.go(S_TRAILER); if (getenv("GDE_TACT")) app.trailerLoad(atoi(getenv("GDE_TACT")));
+        app.tAct = -2; app.go(S_TRAILER); if (getenv("GDE_TACT")) app.trailerLoad(atoi(getenv("GDE_TACT"))); if (getenv("GDE_TINTRO")) { app.tAct = -1; app.tT = 0; app.go(S_TRAILER); app.tAct = -1; } if (getenv("GDE_TEND")) { app.tAct = 5; app.tT = 9; app.go(S_TRAILER); app.tAct = 5; }
         if (film && arg == "--trailer") { // fragman: kısa sahneler, sabit adımla çizilir
             const int fps = argc > 3 ? atoi(argv[3]) : 30; const float dt = 1.f / fps; Game& g = app.g; FILE* pipe = nullptr; SetRandomSeed(11);
             struct Clip { int ch; float secs; float x0, y0, x1, y1, yaw0, yaw1, pit0, pit1; float ex0, ey0, ex1, ey1; int kind; };

@@ -1,6 +1,7 @@
 // Menüler, ara sahneler, ayarlar ve gizli Cold Files ekranı.
 #pragma once
 #include "cut.h"
+#include "trailer_levels.h"
 
 enum Screen { S_LOGO, S_DISCLAIMER, S_MENU, S_DIFF, S_SETTINGS, S_AUDIO, S_GFX, S_CONTROLS, S_PADSETUP, S_LANG, S_STORY, S_CUT, S_VIDEO, S_LOADING, S_PLAY, S_PAUSE, S_CHOICE, S_LORE, S_JUMP, S_GRAVE, S_DEATH, S_END, S_CREDITS, S_SECRET,
     S_CHAPTERS, S_ENDINGS, S_ACH, S_ENDCARD, S_ROBALIEN, S_TRAILER };
@@ -144,7 +145,7 @@ struct App {
         if (screen == S_DIFF && uiBack()) go(S_MENU);
         EndMode2D();
     }
-    void backdrop() { if (settingsReturn == S_PAUSE) { r.present(0); } else video.draw(true); }
+    void backdrop() { if (settingsReturn == S_PAUSE || (settingsReturn == S_TRAILER && tAct >= 0)) { r.present(0); } else if (settingsReturn == S_TRAILER) ClearBackground(BLACK); else video.draw(true); }
     void applyWindow() {
         const int S[3][2] = { {1280,720},{1600,900},{1920,1080} };
         bool is = IsWindowState(FLAG_BORDERLESS_WINDOWED_MODE);
@@ -638,14 +639,17 @@ struct App {
     int tAct = -2; float tT = 0, tFl = 0, tFlash = 0, tFade = 1; int tStep = 0; Vector2 tDir{ 0, 1 };
     struct TAct { int ch; const char* name; float dur; };
     static const TAct* tActs(int& n) {
-        static const TAct A[] = { { 1, "KONAK", 56.f }, { 2, "BAHÇE", 42.f }, { 3, "ORMAN", 62.f }, { 4, "TERK EDİLMİŞ KÖY", 46.f }, { 5, "İN", 52.f } };
+        // ch = sahnenin görsel teması (1 konak, 3 orman, 4 köy, 5 in); haritalar fragmana özeldir.
+        static const TAct A[] = { { 4, "KONAK AVLUSU", 54.f }, { 1, "UZUN SALON", 56.f }, { 5, "MAHZEN", 50.f }, { 3, "SİSLİ ORMAN", 62.f }, { 5, "TÖREN SALONU", 56.f } };
         n = 5; return A;
     }
     void trailerLoad(int a) {
         int n; const TAct* A = tActs(n); tAct = a; tT = 0; tStep = 0; tFl = 0; tFlash = 0; tFade = 1;
-        g = Game(); g.load(A[a].ch, 0); g.puppet = true; g.lamp = true; g.graveSeen = true; g.batteries = 3; g.battery = 100;
-        g.ex = 1.5f; g.ey = 1.5f; snd.silence(); go(S_TRAILER); tAct = a; DisableCursor();
+        g = Game(); g.load(A[a].ch, 0); buildTrailerScene(g, a); g.puppet = true; g.lamp = true; g.graveSeen = true; g.batteries = 3; g.battery = 100;
+        snd.silence(); go(S_TRAILER); tAct = a; DisableCursor();
     }
+    Texture2D tLg[2]{}; bool tLgOk = false;
+    void tLogos() { if (tLgOk) return; tLgOk = true; const char* f[2] = { "data/sprites/destroy_holding.png", "data/sprites/destroy_games.png" }; for (int i = 0; i < 2; i++) { tLg[i] = LoadTexture(asset(f[i]).c_str()); if (tLg[i].id) SetTextureFilter(tLg[i], TEXTURE_FILTER_BILINEAR); } }
     void tHide() { g.ex = 1.5f; g.ey = 1.5f; }
     // Gulyabani'yi bakış yönünde, açık alan elverdiğince "d" hücre ileriye yerleştirir (arkaya: back=true).
     void tPlace(float d, bool back = false) {
@@ -655,72 +659,75 @@ struct App {
     void tBurst(float s) { tFl = s; }
     void tScare() { tFlash = 1; snd.play("jumpscare1.mp3"); snd.play("growl", 1.f, .7f); }
     bool tAt(float t) { return tT >= t && tT - GetFrameTime() < t; }
+    void tLight(int type, int idx, float at) { int k = 0; for (auto& p : g.props) if (p.type == type) { if (k == idx && tT > at && !p.on) { p.on = true; g.mapDirty = true; snd.play("lamp.mp3", .9f); snd.play("growl", .6f, .6f); } k++; } }
+    void tChase(float dt, float sp, float stop) { float dx = g.px - g.ex, dy = g.py - g.ey, l = sqrtf(dx * dx + dy * dy); if (l > stop) { float st = std::min(sp * dt, l); float nx = g.ex + dx / l * st, ny = g.ey + dy / l * st; if (!g.solid(nx, ny)) { g.ex = nx; g.ey = ny; } } }
     void trailerScript(float dt) {
-        int n; const TAct* A = tActs(n); int ch = A[tAct].ch; (void)dt;
+        int a = tAct;
         if (tFl > 0) { tFl -= dt; g.flicker = frand(.08f, .55f); if (tFl <= 0) g.flicker = 1; }
         if (tFlash > 0) tFlash = std::max(0.f, tFlash - dt * 1.6f);
-        if (ch == 1) {
-            if (tAt(7)) { tBurst(.9f); snd.play("growl", .45f, .6f); }
-            if (tAt(15)) { tPlace(9); } if (tAt(17.5f)) { tBurst(1.1f); } if (tAt(18.4f)) tHide();
-            if (tAt(26)) { snd.play("creak", .9f, .6f); }
-            if (tAt(33)) { tBurst(.6f); tPlace(7); } if (tAt(36)) { tBurst(.9f); } if (tAt(36.9f)) { tHide(); snd.play("creak", .8f, .5f); }
-            if (tAt(46)) { tBurst(1.2f); tPlace(5.5f); } if (tAt(47.4f)) tHide();
-        } else if (ch == 2) {
+        if (a == 0) {         // avlu
+            if (tAt(9)) snd.play("growl", .5f, .5f);
+            if (tAt(14)) tPlace(15); if (tAt(21)) tBurst(.8f); if (tAt(21.7f)) tHide();
+            if (tAt(30)) { tPlace(11); } if (tT > 30 && tT < 40) tChase(dt, .9f, 6.f); if (tAt(40)) tBurst(1.1f); if (tAt(41.1f)) tHide();
+        } else if (a == 1) {  // salon
+            if (tAt(8)) { tBurst(.9f); snd.play("growl", .45f, .6f); }
+            if (tAt(16)) tPlace(16); if (tAt(19)) tBurst(1.f); if (tAt(19.9f)) tHide();
+            if (tAt(28)) snd.play("creak", .9f, .6f);
+            if (tAt(34)) { tPlace(10); tBurst(.5f); } if (tAt(37)) tBurst(.9f); if (tAt(37.9f)) { tHide(); snd.play("creak", .8f, .5f); }
+            if (tAt(46)) { tBurst(1.2f); tPlace(6); } if (tAt(47.4f)) tHide();
+        } else if (a == 2) {  // mahzen
             if (tAt(10)) snd.play("growl", .5f, .5f);
-            if (tAt(13)) tPlace(14); if (tAt(20)) { tBurst(.8f); } if (tAt(20.7f)) tHide();
-            if (tAt(28)) tPlace(10); if (tAt(33)) { tBurst(1.f); } if (tAt(33.9f)) tHide();
-        } else if (ch == 3) {
-            int k = 0; for (auto& p : g.props) if (p.type == PR_LANTERN) { if (k == 0 && tT > 8) p.on = true; if (k == 1 && tT > 22) p.on = true; if (k == 2 && tT > 36) p.on = true; k++; }
-            if (tAt(8) || tAt(22) || tAt(36)) { snd.play("lamp.mp3", .9f); snd.play("sting", .35f, 1.5f); g.mapDirty = true; }
-            if (tAt(44)) { tPlace(13, true); snd.play("growl", .8f, .6f); }
-            if (tT > 44 && tT < 55) { // arkadan koşarak yaklaşır
-                float dx = g.px - g.ex, dy = g.py - g.ey, l = sqrtf(dx * dx + dy * dy);
-                if (l > 2.4f) { float st = std::min(4.4f * dt, l); float nx = g.ex + dx / l * st, ny = g.ey + dy / l * st; if (!g.solid(nx, ny)) { g.ex = nx; g.ey = ny; } }
-                else if (tStep == 0) { tStep = 1; tScare(); }
-            }
-            if (tT > 55 && tStep == 1) { tHide(); tStep = 2; }
-        } else if (ch == 4) {
-            if (tAt(12)) snd.play("growl", .5f, .5f);
-            if (tAt(15)) tPlace(12);
-            if (tT > 15 && tT < 30) { float dx = g.px - g.ex, dy = g.py - g.ey, l = sqrtf(dx * dx + dy * dy); if (l > 5.f) { float st = 1.5f * dt; float nx = g.ex + dx / l * st, ny = g.ey + dy / l * st; if (!g.solid(nx, ny)) { g.ex = nx; g.ey = ny; } } }
-            if (tAt(30)) tBurst(1.2f); if (tAt(31.2f)) tHide();
-            if (tAt(38)) { tPlace(6); tBurst(.5f); } if (tAt(40)) { tBurst(.8f); } if (tAt(40.8f)) tHide();
-        } else {
-            int k = 0; for (auto& p : g.props) if (p.type == PR_BRAZIER) { if (k == 0 && tT > 8) p.on = true; if (k == 1 && tT > 16) p.on = true; if (k == 2 && tT > 24) p.on = true; k++; }
-            if (tAt(8) || tAt(16) || tAt(24)) { snd.play("lamp.mp3", .9f); snd.play("growl", .7f, .6f); g.mapDirty = true; }
-            if (tAt(34)) { tBurst(1.f); } if (tAt(35)) tPlace(7);
-            if (tAt(41)) { tPlace(3.2f); tScare(); } if (tAt(43.5f)) tHide();
+            if (tAt(18)) { tPlace(12); tBurst(.5f); } if (tAt(22)) tBurst(1.f); if (tAt(22.9f)) tHide();
+            if (tAt(32)) { tPlace(7); } if (tT > 32 && tT < 38) tChase(dt, 1.4f, 3.5f); if (tAt(38)) { tBurst(1.f); tScare(); } if (tAt(39.6f)) tHide();
+        } else if (a == 3) {  // orman
+            tLight(PR_LANTERN, 0, 8); tLight(PR_LANTERN, 1, 18); tLight(PR_LANTERN, 2, 28); tLight(PR_LANTERN, 3, 38); tLight(PR_LANTERN, 4, 46);
+            if (tAt(48)) { tPlace(13, true); snd.play("growl", .8f, .6f); }
+            if (tT > 48 && tT < 60) { float dx = g.px - g.ex, dy = g.py - g.ey, l = sqrtf(dx * dx + dy * dy); tChase(dt, 4.4f, 2.4f); if (l <= 2.6f && tStep == 0) { tStep = 1; tScare(); } }
+            if (tT > 56 && tStep == 1) { tHide(); tStep = 2; }
+        } else {              // tören salonu
+            for (int i = 0; i < 8; i++) tLight(PR_BRAZIER, i, 6.f + i * 3.f);
+            if (tAt(34)) tBurst(1.f); if (tAt(35)) tPlace(8);
+            if (tAt(46)) { tPlace(3.2f); tScare(); } if (tAt(48.5f)) tHide();
         }
     }
     void trailer(float dt) {
         int n; tActs(n);
+        if (tAct >= 0 && tAct < n && !IsCursorHidden()) DisableCursor();
         if (tAct == -2) { // karşılama: kontroller
             beginUi(); ClearBackground(BLACK);
             textC("GULYABANİ REMAKE — DUYURU FRAGMANI SÜRÜMÜ", 640, 200, 38, { 214, 190, 150, 255 });
             textC("Elle oynanır; sahneler senaryoludur.", 640, 270, 24, GRAY);
             textC("WASD hareket · Fare bakış · F fener · Shift koşu", 640, 330, 22, RAYWHITE);
             textC("ENTER: sonraki sahne   BACKSPACE: sahneyi baştan   [ ] : önceki / sonraki   ESC: çıkış", 640, 370, 22, RAYWHITE);
-            textC("Kayda başlayınca ENTER'a bas.", 640, 450, 26, GOLD); EndMode2D();
+            textC("G: Grafik / Ses / Kontrol ayarları (sahne içinde F1)", 640, 420, 22, RAYWHITE);
+            textC("Kayda başlayınca ENTER'a bas.", 640, 480, 26, GOLD); EndMode2D();
+            if (IsKeyPressed(KEY_G)) { settingsReturn = S_TRAILER; go(S_SETTINGS); return; }
             if (IsKeyPressed(KEY_ENTER) || IsKeyPressed(KEY_SPACE)) { tAct = -1; tT = 0; snd.silence(); go(S_TRAILER); }
             if (IsKeyPressed(KEY_ESCAPE)) quit = true; return;
         }
-        if (tAct == -1) { // açılış kartı
-            tT += dt; beginUi(); ClearBackground(BLACK);
-            float a1 = Clamp(tT / 1.2f, 0, 1) * Clamp((4.2f - tT) / 1.f, 0, 1);
-            textC("DESTROY HOLDING", 640, 300, 54, Fade({ 214, 190, 150, 255 }, a1)); textC("sunar", 640, 372, 26, Fade(GRAY, a1)); EndMode2D();
-            if (tT > 4.6f || IsKeyPressed(KEY_ENTER)) trailerLoad(0);
+        if (tAct == -1) { // açılış: Holding logosu → (çapraz geçiş) → Games logosu
+            tT += dt; beginUi(); ClearBackground(BLACK); tLogos();
+            const float T1 = 1.4f, H1 = 3.2f, X = 1.6f, H2 = 3.2f, F = 1.2f;   // belirme, bekleme, çapraz geçiş, bekleme, sönme
+            float a0 = Clamp(tT / T1, 0, 1) * (1.f - Clamp((tT - (T1 + H1)) / X, 0, 1));
+            float a1 = Clamp((tT - (T1 + H1)) / X, 0, 1) * (1.f - Clamp((tT - (T1 + H1 + X + H2)) / F, 0, 1));
+            for (int i = 0; i < 2; i++) { float al = i ? a1 : a0; if (al > 0 && tLg[i].id) DrawTexturePro(tLg[i], { 0, 0, (float)tLg[i].width, (float)tLg[i].height }, { 440, 160, 400, 400 }, { 0, 0 }, 0, Fade(WHITE, al)); }
+            EndMode2D();
+            if (tT > T1 + H1 + X + H2 + F || IsKeyPressed(KEY_ENTER)) trailerLoad(0);
             if (IsKeyPressed(KEY_ESCAPE)) quit = true; return;
         }
         if (tAct >= n) { // bitiş kartı
             tT += dt; beginUi(); ClearBackground(BLACK);
             float a = Clamp(tT / 2.f, 0, 1), b = Clamp((tT - 2.5f) / 1.5f, 0, 1), c = Clamp((tT - 4.5f) / 1.5f, 0, 1);
-            DrawCircleGradient(640, 330, 520, Fade({ 150, 20, 14, 255 }, .25f * a), BLANK);
-            textC("GULYABANİ", 640, 230, 120, Fade({ 214, 190, 150, 255 }, a)); textC("R E M A K E", 640, 360, 34, Fade({ 190, 52, 36, 255 }, b));
-            textC("31 OCAK 2027", 640, 448, 44, Fade(RAYWHITE, c)); textC("itch.io ve Microsoft Store'da", 640, 508, 26, Fade({ 226, 200, 150, 255 }, c));
-            textC("Destroy Holding", 640, 600, 22, Fade(GRAY, c)); EndMode2D();
+            DrawCircleGradient(640, 360, 520, Fade({ 150, 20, 14, 255 }, .25f * a), BLANK);
+            textC("GULYABANİ", 640, 128, 120, Fade({ 214, 190, 150, 255 }, a)); textC("R E M A K E", 640, 258, 34, Fade({ 190, 52, 36, 255 }, b));
+            textC("31 OCAK 2027", 640, 316, 44, Fade(RAYWHITE, c));
+            { const char* st[3] = { "ITCH.IO", "MICROSOFT STORE", "DESTROY GAMES LAUNCHER" }; for (int i = 0; i < 3; i++) textC(st[i], 640, 382 + i * 30, 22, Fade({ 226, 200, 150, 255 }, c)); }
+            tLogos(); for (int i = 0; i < 2; i++) if (tLg[i].id) DrawTexturePro(tLg[i], { 0, 0, (float)tLg[i].width, (float)tLg[i].height }, { 640.f + (i ? 20.f : -100.f), 504.f, 80, 80 }, { 0, 0 }, 0, Fade(WHITE, c));
+            EndMode2D();
             if (IsKeyPressed(KEY_BACKSPACE)) trailerLoad(n - 1);
             if (IsKeyPressed(KEY_ESCAPE)) quit = true; return;
         }
+        if (IsKeyPressed(KEY_F1)) { EnableCursor(); settingsReturn = S_TRAILER; go(S_SETTINGS); return; }
         if (IsKeyPressed(KEY_ESCAPE)) { EnableCursor(); tAct = -2; snd.silence(); return; }
         if (IsKeyPressed(KEY_BACKSPACE)) { trailerLoad(tAct); return; }
         if (IsKeyPressed(KEY_ENTER) || IsKeyPressed(KEY_RIGHT_BRACKET)) { if (tAct + 1 >= n) { tAct = n; tT = 0; snd.silence(); EnableCursor(); } else trailerLoad(tAct + 1); return; }
