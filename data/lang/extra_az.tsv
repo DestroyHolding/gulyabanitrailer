@@ -1,0 +1,376 @@
+disc_title	XƏBƏRDARLIQ
+disc_1	Bu oyunda qəfil qorxu səhnələri, yüksək səslər, qan və narahatedici görüntülər var.
+disc_2	Yanıb-sönən işıqlar işığa həssas insanlarda tutmaya səbəb ola bilər. Başgicəllənmə və ya narahatlıq hiss etsəniz, oyunu dərhal dayandırın.
+disc_3	Ürək xəstəliyi olanlara və hamilələrə tövsiyə edilmir.
+disc_4	Hekayə və personajlar uydurmadır. Qulyabani xalq rəvayətlərindən ilhamlanıb.
+disc_tag	Qulaqcığını tax, işığı söndür. Arxandan səs gəlsə, dönüb baxmaq sənin ixtiyarındadır.
+disc_ok	ANLADIM, DAVAM ET
+gulaModel	Qulyabani görünüşü
+gulaClassic	Klassik 2D
+graveSub	Torpağı qazılmış bir məzar... Deməli, Qulyabani hər gecə buradan qalxır.
+quit	ÇIXIŞ
+set_audio	SƏS
+set_gfx	VİDEO
+set_ctrl	İDARƏETMƏ
+master	Ümumi səs
+music	Musiqi
+sfx	Effektlər
+fullscreen	Tam ekran
+winsize	Pəncərə ölçüsü
+vsync	VSync
+fps	FPS limiti
+rscale	Render miqyası
+fov	Görmə sahəsi
+brightness	Parlaqlıq
+grain	Film dənəsi
+subtitles	Altyazılar
+sens	Baxış həssaslığı
+inverty	Y oxunu tərsinə çevir
+reset	Düymələri sıfırla
+on	AÇIQ
+off	BAĞLI
+unlimited	LİMİTSİZ
+presskey	Düyməyə bas… (ESC: ləğv et)
+act_0	İrəli
+act_1	Geri
+act_2	Sola
+act_3	Sağa
+act_4	Qaç / nəfəsini tut
+act_5	Çömbəl
+act_6	Qarşılıqlı əlaqə
+act_7	Fənər
+act_8	Fənəri doldur
+padhelp	Gamepad: sol analoq hərəkət · sağ analoq baxış · A qarşılıqlı əlaqə · B çömbəl · Y fənər · LB doldur · RT qaç / nəfəsini tut · START fasilə
+holdbreath	[ {k} ] NƏFƏSİNİ TUT
+breath	NƏFƏS
+continue_hint	Davam et: ENTER / A
+skip_hint	Keç: ENTER / A
+secretMenu	• SOYUQ DOSYE
+secretHint	Qırmızı əjdaha özünü yalnız qaranlıqda, diz çökənlərə göstərir.
+cf_sub	İş: "Qırmızı Əjdaha"
+cf_l1	İLK RAPORT
+cf_t1	CİNAYƏT YERİ: KORHAN ÇARDAĞI
+cf_b1	Qurban: Vedat Korhan (55), iş otağında ölü tapılıb.\n\nOtaqda sınmış şərab stəkanı və yaşma heykəl: Qırmızı Əjdaha.\n\nQara dəri əlcəkləri zibil qutusundadır.
+cf_l2	POLİS 1887
+cf_t2	XƏZİNƏ AXTARANIN İFADƏSİ
+cf_b2	"Evin ən qaranlıq divarında yaşma əjdaha gördüm. Qulyabani belə ona yaxın durmurdu.\n\nDostum ona çılpaq əli ilə toxundu. O, səhəri görmədi."\n\nKatibin qeydi: Heykəl Korhan adlı taciriə satılıb.
+cf_l3	ARXİV
+cf_t3	KORHAN AİLƏSİNDƏ FACİƏ (1999)
+cf_b3	Hikmet Korhan şübhəli yanğında həlak olub.\n\nHadisə yerində yalnız ailə vəkili olub, o vaxt hələ təcrübəçi idi.\n\nYanğından yalnız bir əşya sağ çıxıb: yaşma heykəl.
+cf_l4	GİZLİ
+cf_t4	DEKTİVƏ QEYD
+cf_b4	Bu dosyeni tapmısansa, qaranlıqda necə axtarmağı bilirsən.\n\nİş bağlanmayıb. Həqiqət heç vaxt səthdə olmur.\n\nSOYUQ DOSYELƏR — Destroy Games
+cf_site	SOYUQ DOSYELƏR SAYTINI AÇ
+cf_back	ÇARDAĞA QAYIT
+flashes	Yanıb-sönmə effektləri
+p_drawer	Siyirməni aç
+p_chest	Sandığı aç
+p_cabinet	Şkafı aç
+p_take	Götür
+p_hide	Gizlən
+p_door	Qapını yoxla
+p_note	Qeydi oxu
+p_ring	Üzüyə bax
+p_lantern	Fənəri yandır
+p_brazier	Manqalı yandır
+p_man	Yaralı kişi ilə danış
+p_pod	Düşən kürəyə toxun
+p_coffin	Tabuta yaxınlaş
+p_gold	Sandığı aç
+needLanterns	Darvaza bağlıdır. Üç fənərin hamısı yanmayınca yol açılmayacaq.
+needHalves	Sərdabə qapısı bağlıdır. Açarın hər iki yarısı lazımdır.
+needBraziers	Möhür qırılmayıb. Üç manqalın hamısını yandır.
+lanternLit	Fənər yandı
+brazierLit	Manqal yandı
+lanternsAllT	YOL AÇILIR
+lanternsAll	Üç fənərin hamısı yanır. Kənd darvazasını artıq açmaq olar. Amma işıq Qulyabaninin diqqətini çəkdi!
+braziersAllT	MÖHÜR QIRILIR
+braziersAll	Üç manqal yanır. Tabut otağı və çıxış pilləkəni açıldı. İni titrəyir!
+manSavedT	YARALI KİŞİ
+manSaved	Yarasının üstünə yağ tökdün. "Sağ ol... Yolun sonunda səni gözləyəcəm", dedi.
+manLeftT	VİCDAN
+manLeft	Arxanı çevirdin. Onun nəfəsi qaranlıqda sönüb getdi.
+goldTaken	Qızıl cibindədir. Nəsə səni izləyir!
+ringTaken	Üzüyü götürdün. Yer titrədi və Qulyabani qəzəbdən ulayıb!
+halvesDone	Yarılar bir-birinə uyğun gəldi: sərdabə açarı!
+it_battery	FƏNƏR YAĞI
+it_battery_d	Dolu fənər yağı qabı. Fənərin üçün, ya da başqa bir iş üçün.
+it_half_a	AÇAR YARISI (A)
+it_half_a_d	Sınmış dəmir açarın sapı. Digər yarı olmadan faydasızdır.
+it_half_b	AÇAR YARISI (B)
+it_half_b_d	Açarın dişli ucu. Digər yarı ilə birləşəndə sərdabəni açır.
+it_amulet_a	TILSIM PARÇASI (I)
+it_amulet_a_d	Yaşıl daşlı qədim tılsımın bir parçası. Soyuq və sakit halda uğuldayır.
+it_amulet_b	TILSIM PARÇASI (II)
+it_amulet_b_d	Tılsımın ikinci parçası. Birincisinə yaxınlaşdıranda istiləşir.
+it_amulet_c	TILSIM PARÇASI (III)
+it_amulet_c_d	Üçüncü parça. Üçü birlikdə nəyisə möhürləyə bilər.
+hudAmulet	Tılsım
+creditsThanks	XÜSUSİ TƏŞƏKKÜR
+obj_lanterns	Yol fənərləri
+obj_gate	Kənd darvazasına get
+obj_halves	Sərdabə açarının yarıları
+obj_crypt	Sərdabə qapısına get
+obj_braziers	Manqallar
+obj_final	Tabuta get və ya çıx
+loadSubCh3	Meşə
+loadSubCh4	Tərk edilmiş kənd
+loadSubCh5	Qulyabaninin İni
+loadHint3	Yol fənərlərini yandır. Ağacların kölgəsində qal.
+loadHint4	Sərdabə açarının hər iki yarısını tap. Evlər meşədən daha təhlükəsiz deyil.
+loadHint5	Üç manqalı yandır. Sonra qərar ver: qaç, yandır, möhürlə... ya da onun yerini tut.
+m_chapters	FƏSİLLƏR
+m_endings	SONLUQLAR
+m_ach	NAİLİYYƏTLƏR
+chapters_hint	Fəsilə ilk girişdəki seçimlərinlə yenidən başla. Fərqli qərarlar fərqli sonluqlara aparır.
+endLabel	SONLUQ
+sum_man	Yaralı kişi
+sum_man_saved	xilas edildi
+sum_man_left	tərk edildi
+sum_man_none	rastlaşılmadı
+sum_ring	Məzar üzüyü
+sum_gold	Kənd ağsaqqalının qızılı
+sum_taken	götürüldü
+sum_nottaken	toxunulmadı
+sum_amulet	Tılsım parçaları
+sum_notes	Oxunan qeydlər
+sum_found	Tapılan sonluqlar
+sum_replay	Hər qərar sonluğu dəyişir.
+ach_unlocked	NAİLİYYƏT QAZANILDI
+c_man	Yaralı bir kişi ağaca söykənib, ayağı tələyə düşüb. "Xahiş edirəm... fənər yağın varsa, yarama tök. Yenə yeriyə bilərəm."
+c_gold	Ağsaqqalın sandığı parıldayan qızılla doludur. Amma qeydlərə görə, bu qızıl lənətlidir.
+c_ring	Torpağın kənarında qırmızı daşlı üzük parıldayır. Açıq-aydın məzara aiddir.
+c_coffin	Daş tabutda üç çökək var, qapağın altından xırıltı gəlir... Qərar ver.
+c_exit	Çıxışa çatırsan. Başındakı çip zonqldayır, göydə firuzəyi işıq titrəyir.
+o_man_help	Ona kömək et (1 fənər yağı sərf olunur)
+o_man_leave	Onu burax
+o_back	Boş ver
+o_need_oil	fənər yağı yoxdur
+o_gold_take	Qızılı götür
+o_gold_leave	Burax
+o_ring_take	Üzüyü götür
+o_ring_leave	Burax
+o_cof_seal	Tılsımı yerləşdir və möhürlə
+o_cof_burn	Sümükləri yandır (2 fənər yağı)
+o_cof_ring	Üzüyü tax
+o_need0	üç tılsım parçası lazımdır
+o_need1	2 fənər yağı lazımdır
+o_need2	üzüyün yoxdur
+o_exit_road	Kənd yolu ilə get
+o_exit_chip	Çipin siqnalına get
+rb_from	ÇİPDƏN MESAJ  ·  göndərən naməlum
+rb_msg	Dostum, yadplanetlilər səni qaçırıb və içinə çip qoyub. Hə, get bossu öldür. Sonra məni tap və xəbər ver.
+rb_keys	WASD: hərəkət  ·  Siçan: nişan  ·  Sol klik / SPACE: atəş  ·  SHIFT: qaç  ·  ESC: qaç get
+rb_win	BOSS ÖLDÜ
+rb_win2	Oyun bitdi. Elə sadə oyun idi.\n\nİndi get onu tap və ona de.
+rb_hp	CAN
+rb_wave	DALĞA
+rb_dead	ÖLDÜN
+rb_exit	Qaç və geri qayıt
+rb_backT	ÇİP SUSUR
+rb_back	Boss öldü və çip susub. Amma içində kiçik bir siqnal hələ də yanıb-sönür... çıxışa çatanda ona bir də qulaq asa bilərsən.
+rb_fled	Çip susur. Düşən kürə hələ də oradadır.
+ch2To3.0	Dəmir darvaza taybatay açıldı. Amma kənarda xilas yox idi.
+ch2To3.1	Çardağın arxasında sonsuz meşə uzanırdı: ay işığı, yaş yarpaqlar, çürümüş budaqlar.
+ch2To3.2	Qulyabaninin uğultusu artıq bağdan yox, ağacların arasından gəlirdi. O, bu meşəni səndən yaxşı tanıyırdı.
+ch2To3.3	Kəndə gedən yol qaranlıqda itmişdi. Yol fənərləri olmasa, çıxış yoxdur.
+ch3To4.0	Üçüncü fənər alışdı. Ağaclar geri çəkildi və köhnə kənd yolunun daşları göründü.
+ch3To4.1	Uzaqda damları çökmüş evlər... Bu kənddən heç kim getməmişdi. O, bir gecədə boşalmışdı.
+ch3To4.2	Küləkdə öz adını eşitdin.
+ch3ToMan.0	Yaralı kişinin pıçıltısı qulağında qaldı: "Yolun sonunda səni gözləyəcəm."
+ch4To5.0	Sərdabənin dəmir qapısı inildədi. Aşağıdan soyuq, torpaq və köhnə piy qoxusu qalxdı.
+ch4To5.1	Daş pilləkənlər qaranlığa enirdi. Divarlarda yüzlərlə əl izi, hamısı aşağıya sürünmüşdü.
+ch4To5.2	Bura Qulyabaninin ini idi. Və o səni gözləmirdi... öz evində idi.
+ch3NoteLore.0	★ ÖVÇUNUN gündəliyi ★\n"Üç yol fənəri var idi; kənd əhli hər axşam onları yandırırdı. Yandırmağı dayandırdıqları gün Qulyabani yolda gəzməyə başladı."
+ch3NoteLore.1	★ DÜŞƏN KÜRƏ ★\nŞimal-şərq küncündə göydən bir top düşdü. Kəndlilər ona "Robalien" deyirdi. Ona toxunanın başına qəribə işlər gəlir...
+ch3NoteLore.2	★ YARALI KİŞİNİN CİBİNDƏN ★\n"Tələyə düşəndə heç kim gəlmir. Gələn olsa, qoy kömək etsin; qaranlıqda tək qalan həmişə onun ilk yeməyi olur."
+ch4NoteLore.0	★ AĞSAQQALIN MÖHÜRÜ ★\n"Qulyabaninin məzarından üzüyü götürən xəzinə axtaranlar bunun üçün kəndi itirdilər. Məzara toxunan geri qayıdır."
+ch4NoteLore.1	★ MOLLANIN QEYDİ ★\n"Tılsımın üç parçası var: biri meşədə, ikisi kənddə. Birlikdə onu möhürləyə bilərlər. Amma hörmətsiz olmaz."
+ch4NoteLore.2	★ KƏND QEYDİYYATI ★\n"Ağsaqqalın sandığındakı qızıl lənətlidir. Onu kim götürsə, Qulyabani həmin gecə onun izinə düşür."
+ch5NoteLore.0	★ DİVARDAKI YAZI ★\n"Dörd yol: Qaç. Yandır. Möhürlə. Ya da onun yerini tut. Üzüyü taxan özünü qoruyucu sanır."
+ch5NoteLore.1	★ SON SƏHİFƏ ★\n"O rahat yatsın deyə: bütöv tılsım, mərhəmətin sübutu və heç nə oğurlanmamış olmalıdır. Keçmişi bilməyən isə uğursuz olacaq."
+endname_escape	QAÇIŞ
+endhint_escape	Heç nəyi dəyişmədən inin tərkini et.
+end_escape.0	Pilləkənlərlə yuxarı qaçdın. Soyuq hava üzünə çırpıldı.
+end_escape.1	İnin qapısı arxandan çırpıldı. Qulyabani ulandı, amma arxanca gəlmədi.
+end_escape.2	Sağ qaldın. Bəs arxada qoyduqların?
+end_escape.3	Gecə bitdi. Amma o hələ də aşağıdadır.
+endname_alone	TƏK
+endhint_alone	Yaralı kişini meşədə tərk et və qaç.
+end_alone.0	Pilləkənlərlə çıxdın. Meşədə qoyub getdiyin kişinin nəfəsi yadına düşdü.
+end_alone.1	Səhərə qədər yeridin. Sivilizasiyaya qayıdanda baş verənləri heç kimə danışmadın.
+end_alone.2	Hər gecə küləkdə adını eşidirsən. Bu dəfə o deyil. Bu, sənin vicdanındır.
+end_alone.3	Yaşadın. Amma təksən.
+endname_two	İKİ SAĞ QALAN
+endhint_two	Yaralı kişini xilas et və birlikdə qaç.
+end_two.0	Onu pilləkənin başında tapdın: yaralı kişi, ayağı sarılı, verdiyin yağla yanan fənər əlində.
+end_two.1	"Sən məni atmadın", dedi. "Mən də səni atmayacağam."
+end_two.2	Çiyin-çiyinə səhərin ilk işığına doğru yeridiniz.
+end_two.3	İkisi girdi, ikisi çıxdı. Bu evdə bu, nadir haldır.
+endname_greed	HİRS
+endhint_greed	Ağsaqqalın qızılını götür və qaç.
+end_greed.0	Cibindəki qızıl ağır idi və hər addımda cingildəyirdi. Yenə də qurtuldun.
+end_greed.1	Evdə qızılı saymağa başladığın gecə qapının arxasında ağır nəfəs eşitdin.
+end_greed.2	Qulyabani oğurlanan hər şeyin izinə düşür.
+end_greed.3	Qızıl hələ də parlayır. Sən isə yox.
+endname_betrayal	XƏYANƏT
+endhint_betrayal	Yaralı kişini xilas et, sonra qızılı götür.
+end_betrayal.0	Yaralı kişi səninlə çıxdı. Və cibindəki qızılın səsini eşitdi.
+end_betrayal.1	"Yarısı məndir", dedi əvvəlcə. Sonra: "Hamısı mənimdir."
+end_betrayal.2	Dan yeri sökülməmiş meşənin kənarında tək oyandın. Cibin boş idi. Yanında bir qeyd: "Yağ üçün sağ ol."
+end_betrayal.3	Qaranlıqda həm yaxşılıq, həm hirs öz qiymətini tələb edir.
+endname_ash	KÜL
+endhint_ash	Tabutdakı sümükləri iki qab yağla yandır.
+end_ash.0	Tabutun qapağını itələdin. İçindəki məxluq quru skelet kimi uzanırdı... amma göz çuxurları səni izləyirdi.
+end_ash.1	İki qab yağı boşaltdın və fənərini atdın.
+end_ash.2	Alovlar tavana qalxdı. Qulyabaninin qışqırığı inin içində əks-səda verdi, sonra kəsildi.
+end_ash.3	Geriyə kül qoxusu və heç kimin izah edə bilmədiyi sükut qaldı.
+endname_guardian	YENİ MÜHAFİZƏÇİ
+endhint_guardian	Məzardan üzüyü götür və tabutun yanında tax.
+end_guardian.0	Üzüyü taxdığın an damarlarını nəsə soyuq doldurdu.
+end_guardian.1	Sümüklər toz olub dağıldı. Qulyabaninin yerini tutmuşdun və çox gec anladın.
+end_guardian.2	Barmaqların uzandı. Səsin boğazında uğultuya çevrildi.
+end_guardian.3	İndi qalxan sənsən. Növbəti qurban bu qapını sonra açan olacaq.
+endname_seal	MÖHÜR
+endhint_seal	Tabutu üç tılsım parçasının hamısı ilə möhürlə.
+end_seal.0	Üç tılsım parçasını tabutun çökəklərinə yerləşdirdin. Yaşıl işıq daşdan daşa axdı.
+end_seal.1	Qapaq güclə örtüldü. İçəridən cızıltı gəldi, sonra kəsildi.
+end_seal.2	Qulyabani yatır. Amma möhürlər əsrdə bir zəifləyir.
+end_seal.3	Bu gecə kənd rahat yatacaq.
+endname_peace	SULH
+endhint_peace	Heç nə oğurlamadan, keçmişi öyrənib, yaralı kişini xilas edib və tılsımı tamamlayaraq onu möhürlə.
+end_peace.0	Tılsımı tabutun üstünə qoydun. Bu dəfə yaşıl işıq qəzəbli yox, sakit yandı.
+end_peace.1	Qulyabaninin kölgəsi tabutun yanında göründü. Əli çiynini tapdı, sərt yox, vidalaşan kimi.
+end_peace.2	"Məzarıma toxunulmadı", pıçıldadı. "Adım xatırlandı. Gedə bilərəm."
+end_peace.3	Bir uğultu qalxdı və in sükuta qərq oldu. Neçə ildən sonra ilk dəfə kəndin sübh namazı dinclik içində qılındı.
+endname_stars	ULDUZLARIN ARDINDA
+endhint_stars	Robalien bossunu öldür və çipin siqnalına get.
+end_stars.0	Çıxışda çipin zonqldadığını hiss etdin. Göy firuzəyi işıqla yarıldı.
+end_stars.1	Meşənin üstündə bir gəmi asılı qalmışdı. Qapısında səndən əvvəl qaçırılan kişi dayanırdı.
+end_stars.2	"Bossu öldürdün", dedi. "Mən səni artıq tapmışdım. Gəl, çox məruzən var."
+end_stars.3	Qulyabani çox arxada qaldı. Qabaqda daha böyük bir hekayə var.
+ach_0	Maraqlı
+ach_0_d	İlk siyirməni, şkafı və ya sandığı aç.
+ach_1	Nəfəsini Tut
+ach_1_d	Qarderobda və ya kolun içində gizlən.
+ach_2	Çardaqdan Çıxış
+ach_2_d	1-ci fəsli bitir.
+ach_3	Bağ Darvazası
+ach_3_d	2-ci fəsli bitir.
+ach_4	Məzar Oyanır
+ach_4_d	Qulyabaninin məzarından qalxdığını gör.
+ach_5	Meşənin İçindən
+ach_5_d	3-cü fəsli bitir.
+ach_6	İşıq Daşıyan
+ach_6_d	Üç yol fənərinin hamısını yandır.
+ach_7	Kəndin Sirri
+ach_7_d	4-cü fəsli bitir.
+ach_8	Mərhəmət
+ach_8_d	Yaralı kişini xilas et.
+ach_9	Soyuq Ürək
+ach_9_d	Yaralı kişini taleyinə burax.
+ach_10	Tamahkar
+ach_10_d	Ağsaqqalın qızılını götür.
+ach_11	Qadağan Üzük
+ach_11_d	Məzardan üzüyü götür.
+ach_12	Tılsım Tamamdır
+ach_12_d	Üç tılsım parçasının hamısını tap.
+ach_13	Tarixçi
+ach_13_d	Bir oyunda 12 qeyd oxu.
+ach_14	Manqal Ustası
+ach_14_d	İndəki üç manqalı yandır.
+ach_15	İlk Sonluq
+ach_15_d	İstənilən sonluğa çat.
+ach_16	Beş Yol
+ach_16_d	5 fərqli sonluq gör.
+ach_17	Hər Sonluq
+ach_17_d	Bütün sonluqları gör.
+ach_18	Kölgəsiz
+ach_18_d	Heç gizlənmədən bir fəsli bitir.
+ach_19	Qorxusuz
+ach_19_d	Oyunu Dəli çətinlik səviyyəsində bitir.
+ach_20	Dosye Açıldı
+ach_20_d	Soyuq Dosyelər sirrini tap.
+ach_21	Boss Öldü
+ach_21_d	Robalien bossunu məğlub et.
+p_stairs	Pilləkəndən istifadə et
+stairsUp	Yuxarı mərtəbəyə qalxdın.
+stairsDown	Birinci mərtəbəyə endin.
+needVaultKey	Polad üzlü qapı bağlıdır. Açar bu mərtəbədə deyil... yuxarıda olmalıdır.
+it_kapi_v	XƏZİNƏ OTAĞININ AÇARI
+it_kapi_v_d	Polad üzlü qapının nazik, ikidişli açarı. Yuxarıda tozlu bir mebelin içində idi.
+it_bos_a	SINIQ MÖHÜR
+it_bos_a_d	Ailə gerbi olan sınmış mum möhürün yarısı.
+it_bos_b	SOLMUŞ FOTOŞƏKİL
+it_bos_b_d	Üzlər solub. Arxasında yalnız bir tarix qalıb.
+it_bos_c	ÇÜRÜMÜŞ ŞAM
+it_bos_c_d	Yarısı əriyib, hələ də piy qoxusu verir.
+it_bos_d	KÖHNƏ MEDAL
+it_bos_d_d	Qaralmış latun. Yazı oxunmur.
+it_bos_e	BOŞ DƏRMAN ŞÜŞƏSİ
+it_bos_e_d	Etiket qopub düşüb. İçində acı bir qoxu qalıb.
+it_bos_f	YIRTIQ MƏKTUB
+it_bos_f_d	Yalnız bir sətir oxunur: "Heç vaxt pilləkənlə aşağı düşmə."
+padw_title	GAMEPAD QURAŞDIRMASI
+padw_btn	Gamepad quraşdırması
+padw_none	Gamepad tapılmadı. Onu USB ilə qoş (və ya Bluetooth ilə cütləşdir), sonra bu ekranı yenidən aç. Qoşduqdan sonra pultda istənilən düyməyə bas.
+padw_esc	ESC / geri: çıx
+padw_go	İndi et
+padw_wait	Pulti burax və gözlə...
+padw_skip	Pultunda bu yoxdursa: ENTER / SPACE / klik ilə keç · ESC: ləğv et
+padw_done	Quraşdırma tamamlandı! İndi analoqları və düymələri yoxla.
+padw_hint	Gamepad aşkarlandı, amma tanınmadı: Tənzimləmələr > İdarəetmə > Gamepad quraşdırması
+padw_0	SOL ANALOQU (və ya D-pad) YUXARI it
+padw_1	SOL ANALOQU (və ya D-pad) SAĞA it
+padw_2	SAĞ ANALOQU YUXARI it (yoxdursa keç)
+padw_3	SAĞ ANALOQU SAĞA it (yoxdursa keç)
+padw_4	SOLA DÖN düyməsinə bas
+padw_5	SAĞA DÖN düyməsinə bas
+padw_6	QARŞILIQLI ƏLAQƏ / TƏSDİQ düyməsinə bas
+padw_7	GERİ / ÇÖMBƏL düyməsinə bas
+padw_8	FƏNƏR düyməsinə bas
+padw_9	BATAREYANI DOLDUR düyməsinə bas (yoxdursa keç)
+padw_10	QAÇ düyməsinə bas (yoxdursa keç)
+padw_11	FASİLƏ / START düyməsinə bas
+padw_s0	ƏLAQƏ
+padw_s1	GERİ
+padw_s2	X
+padw_s3	FƏNƏR
+padw_s4	BATAREYA
+padw_s5	RT1
+padw_s6	QAÇ
+padw_s7	START
+padw_s8	↑
+padw_s9	→
+padw_s10	↓
+padw_s11	←
+padw_s12	◄ DÖN
+padw_s13	DÖN ►
+noReturn	Bir daha ora ayaq basmayacağam.
+cs_intro.0	Muhiddin|Muhsin, kənd əhli o çardaqdan uzaq durmağı deyir. Ona lənətli deyirlər.
+cs_intro.1	Muhsin|Lənət yoxsulun cibinə dəymir, Muhiddin. Deyirlər içində xəzinə var.
+cs_intro.2	Ahmed|Xəzinə varsa, gözətçi də var. Bu meşədə külək belə pıçıldayır.
+cs_intro.3	Muhsin|Fənərləri yandırın. Bu gecə ya varlı qayıdırıq, ya da heç qayıtmırıq.
+cs_intro.4	Ahmed|Muhsin... eşitdin? Bu külək deyil.
+cs_intro.5	Muhsin|Sus və yeriməyə davam et. Mən düz arxandayam.
+darkForest	Qaranlıq çox qalındır. Üç yol fənərini yandırmadan irəli gedə bilmərəm.
+it_flint	ÇAXMAQDAŞI
+it_flint_d	Kəskin kənarlı quru çaxmaqdaşı. Poladla vuranda qığılcım verir.
+it_tinder	ÇİL
+it_tinder_d	Quru, yumşaq bir çil parçası. Qığılcımı dərhal tutur.
+needFire	Od yandırmaq üçün heç nəyim yoxdur. Çaxmaqdaşı və çil tapmalıyam.
+loadSubCh6	Uçuq Kilsə
+loadSubCh7	Kömür Mədəni
+loadSubCh8	Tərk Edilmiş Xəstəxana
+loadSubCh9	Buz Mağarası
+loadSubCh10	Qulyabaninin Ürəyi
+ch5To6.0	Qulyabaninin yuvasından çıxdın, amma yeraltı burada bitmirdi. Pillələr səni daha dərinə, köhnə kilsənin xarabalıqlarına apardı.
+ch5To6.1	Günbəzdən sızan soyuq ay işığı səpələnmiş şamları işıqlandırırdı. Bu dəfə o da daha sürətli idi.
+ch6To7.0	Kilsənin zəngi öz-özünə çalındı. Sınıq qapının arxasından kömür və rütubət qoxusu gəlirdi.
+ch6To7.1	Mədən keçidləri daralırdı. Qaranlıqda nəfəsini eşidirdin.
+ch7To8.0	Mədənin sonunda işıq vardı; amma ağ və ölü bir işıq. Tərk edilmiş xəstəxananın dəhlizi uzanırdı.
+ch7To8.1	Hər qapının arxasında eyni pıçıltı: «Hələ buradasan.»
+ch8To9.0	Xəstəxananın zirzəmisindən soyuq külək əsdi. Divarlar buz bağlamışdı, nəfəsin buxara dönürdü.
+ch8To9.1	Qulyabani indi səni daha uzaqdan eşidirdi. Hər addımın bir bahası vardı.
+ch9To10.0	Buzun altında nəsə döyünürdü: yavaş, ağır, canlı bir ürək.
+ch9To10.1	Qulyabaninin evi bunun üstündə idi. İndi son dəfə onun ürəyinə enirdin.

@@ -1,0 +1,376 @@
+disc_title	AVISO
+disc_1	Este jogo contém sustos repentinos, sons altos, sangue e imagens perturbadoras.
+disc_2	Luzes intermitentes podem provocar convulsões em pessoas fotossensíveis. Pare imediatamente se sentir tonturas ou mal-estar.
+disc_3	Não recomendado a pessoas com problemas cardíacos nem durante a gravidez.
+disc_4	A história e as personagens são ficção. O Gulyabani é inspirado em contos populares.
+disc_tag	Coloque os auscultadores e apague a luz. Se ouvir algo atrás de si, virar-se é escolha sua.
+disc_ok	COMPREENDI, CONTINUAR
+gulaModel	Modelo do Gulyabani
+gulaClassic	2D clássico
+graveSub	Uma sepultura aberta na terra... É daqui que o Gulyabani se ergue todas as noites.
+quit	SAIR
+set_audio	ÁUDIO
+set_gfx	VÍDEO
+set_ctrl	CONTROLOS
+master	Volume geral
+music	Música
+sfx	Efeitos
+fullscreen	Ecrã inteiro
+winsize	Tamanho da janela
+vsync	VSync
+fps	Limite de FPS
+rscale	Escala de renderização
+fov	Campo de visão
+brightness	Brilho
+grain	Granulado de filme
+subtitles	Legendas
+sens	Sensibilidade do olhar
+inverty	Inverter eixo Y
+reset	Repor teclas
+on	ATIVADO
+off	DESATIVADO
+unlimited	ILIMITADO
+presskey	Prima uma tecla… (ESC: cancelar)
+act_0	Frente
+act_1	Trás
+act_2	Esquerda
+act_3	Direita
+act_4	Correr / suster a respiração
+act_5	Agachar
+act_6	Interagir
+act_7	Candeeiro
+act_8	Reabastecer candeeiro
+padhelp	Comando: analógico esquerdo mover · analógico direito olhar · A interagir · B agachar · Y candeeiro · LB reabastecer · RT correr / suster a respiração · START pausa
+holdbreath	[ {k} ] SUSTENHA A RESPIRAÇÃO
+breath	FÔLEGO
+continue_hint	Continuar: ENTER / A
+skip_hint	Saltar: ENTER / A
+secretMenu	• PROCESSO ARQUIVADO
+secretHint	O dragão vermelho só se revela no escuro, a quem se ajoelha.
+cf_sub	Caso: "Dragão Vermelho"
+cf_l1	PRIMEIRO RELATÓRIO
+cf_t1	CENA DO CRIME: MANSÃO KORHAN
+cf_b1	Vítima: Vedat Korhan (55), encontrado morto no seu escritório.\n\nUm copo de vinho partido e uma estátua de jade na divisão: o Dragão Vermelho.\n\nAs suas luvas de couro preto estão no lixo.
+cf_l2	POLÍCIA 1887
+cf_t2	DECLARAÇÃO DE UM CAÇADOR DE TESOUROS
+cf_b2	"Na parede mais escura da casa vi um dragão de jade. Até o Gulyabani se mantinha longe dele.\n\nO meu amigo tocou-lhe com as mãos nuas. Não viu a manhã."\n\nNota do escrivão: A estátua foi vendida a um mercador chamado Korhan.
+cf_l3	ARQUIVO
+cf_t3	TRAGÉDIA NA FAMÍLIA KORHAN (1999)
+cf_b3	Hikmet Korhan morreu num incêndio suspeito.\n\nA única pessoa no local era o advogado da família, então ainda estagiário.\n\nSó um objeto sobreviveu ao fogo: uma estátua de jade.
+cf_l4	SEGREDO
+cf_t4	NOTA PARA O DETETIVE
+cf_b4	Se encontrou este processo, sabe olhar no escuro.\n\nO caso não está encerrado. A verdade nunca está à superfície.\n\nPROCESSOS ARQUIVADOS — Destroy Games
+cf_site	ABRIR O SITE DOS PROCESSOS ARQUIVADOS
+cf_back	VOLTAR À MANSÃO
+flashes	Efeitos intermitentes
+p_drawer	Abrir gaveta
+p_chest	Abrir baú
+p_cabinet	Abrir armário
+p_take	Apanhar
+p_hide	Esconder
+p_door	Tentar abrir a porta
+p_note	Ler nota
+p_ring	Olhar para o anel
+p_lantern	Acender a lanterna
+p_brazier	Acender o braseiro
+p_man	Falar com o homem ferido
+p_pod	Tocar na esfera caída
+p_coffin	Aproximar-se do caixão
+p_gold	Abrir o baú
+needLanterns	O portão está trancado. O caminho não se abrirá enquanto as três lanternas não arderem.
+needHalves	A porta da cripta está trancada. Precisa das duas metades da chave.
+needBraziers	O selo está intacto. Acenda os três braseiros.
+lanternLit	Lanterna acesa
+brazierLit	Braseiro aceso
+lanternsAllT	O CAMINHO ABRE-SE
+lanternsAll	As três lanternas ardem. O portão da aldeia já pode ser aberto. Mas a luz atraiu a atenção do Gulyabani!
+braziersAllT	O SELO QUEBRA-SE
+braziersAll	Três braseiros ardem. A câmara do caixão e as escadas de saída estão desbloqueadas. O covil estremece!
+manSavedT	O HOMEM FERIDO
+manSaved	Derramou óleo sobre a ferida dele. 'Obrigado... Esperarei no fim do caminho', disse ele.
+manLeftT	CONSCIÊNCIA
+manLeft	Virou-lhe as costas. A respiração dele extinguiu-se na escuridão.
+goldTaken	O ouro está no seu bolso. Algo está a observá-lo!
+ringTaken	Levou o anel. A terra tremeu e o Gulyabani uivou de raiva!
+halvesDone	As metades encaixam-se: a chave da cripta!
+it_battery	ÓLEO DE CANDEEIRO
+it_battery_d	Uma lata cheia de óleo de candeeiro. Para a sua lanterna, ou para outra coisa.
+it_half_a	METADE DA CHAVE (A)
+it_half_a_d	O cabo de uma chave de ferro partida. Inútil sem a outra metade.
+it_half_b	METADE DA CHAVE (B)
+it_half_b_d	A ponta dentada de uma chave. Unida à outra metade, abre a cripta.
+it_amulet_a	PEÇA DO AMULETO (I)
+it_amulet_a_d	Um fragmento de um amuleto antigo com uma pedra verde. Zumbe, frio e silencioso.
+it_amulet_b	PEÇA DO AMULETO (II)
+it_amulet_b_d	A segunda peça do amuleto. Aquece quando é aproximada da primeira.
+it_amulet_c	PEÇA DO AMULETO (III)
+it_amulet_c_d	A terceira peça. Juntas, as três poderiam selar algo.
+hudAmulet	Amuleto
+creditsThanks	AGRADECIMENTOS ESPECIAIS
+obj_lanterns	Lanternas do caminho
+obj_gate	Ir ao portão da aldeia
+obj_halves	Metades da chave da cripta
+obj_crypt	Ir à porta da cripta
+obj_braziers	Braseiros
+obj_final	Ir ao caixão, ou partir
+loadSubCh3	A Floresta
+loadSubCh4	A Aldeia Abandonada
+loadSubCh5	O Covil do Gulyabani
+loadHint3	Acenda as lanternas do caminho. Fique à sombra das árvores.
+loadHint4	Encontre as duas metades da chave da cripta. As casas não são mais seguras do que a floresta.
+loadHint5	Acenda os três braseiros. Depois decida: fugir, queimar, selar... ou tomar o lugar dele.
+m_chapters	CAPÍTULOS
+m_endings	FINAIS
+m_ach	CONQUISTAS
+chapters_hint	Repita um capítulo com as escolhas que tinha quando entrou nele pela primeira vez. Decisões diferentes levam a finais diferentes.
+endLabel	FINAL
+sum_man	O homem ferido
+sum_man_saved	salvo
+sum_man_left	abandonado
+sum_man_none	nunca encontrado
+sum_ring	O anel da sepultura
+sum_gold	O ouro do chefe da aldeia
+sum_taken	levado
+sum_nottaken	deixado em paz
+sum_amulet	Peças do amuleto
+sum_notes	Notas lidas
+sum_found	Finais encontrados
+sum_replay	Cada decisão muda o final.
+ach_unlocked	CONQUISTA DESBLOQUEADA
+c_man	Um homem ferido encosta-se a uma árvore, com a perna presa numa armadilha. 'Por favor... se tem óleo de candeeiro, derrame-o na ferida. Assim volto a andar.'
+c_gold	O baú do chefe da aldeia está cheio de ouro reluzente. Mas os registos dizem que o ouro está amaldiçoado.
+c_ring	Um anel com uma pedra vermelha brilha à beira da terra revolvida. Pertence claramente à sepultura.
+c_coffin	Três cavidades marcam o caixão de pedra e ouve-se um estertor por baixo da tampa... Decida.
+c_exit	Chega à saída. O chip na sua cabeça lateja e uma luz ciano pisca no céu.
+o_man_help	Ajudá-lo (gasta 1 óleo de candeeiro)
+o_man_leave	Deixá-lo
+o_back	Esquecer
+o_need_oil	sem óleo de candeeiro
+o_gold_take	Levar o ouro
+o_gold_leave	Deixá-lo
+o_ring_take	Levar o anel
+o_ring_leave	Deixá-lo
+o_cof_seal	Colocar o amuleto e selar
+o_cof_burn	Queimar os ossos (2 óleos de candeeiro)
+o_cof_ring	Pôr o anel
+o_need0	requer três peças do amuleto
+o_need1	requer 2 óleos de candeeiro
+o_need2	não tem anel
+o_exit_road	Seguir o caminho da aldeia
+o_exit_chip	Seguir o sinal do chip
+rb_from	MENSAGEM DO CHIP  ·  remetente desconhecido
+rb_msg	Amigo, os alienígenas raptaram-te e meteram-te um chip. Vá, mata o chefe. Depois procura-me e avisa-me.
+rb_keys	WASD: mover  ·  Rato: apontar  ·  Clique esquerdo / ESPAÇO: disparar  ·  SHIFT: correr  ·  ESC: fugir
+rb_win	CHEFE MORTO
+rb_win2	O jogo acabou. Era um jogo assim tão simples.\n\nAgora vai procurá-lo e conta-lhe.
+rb_hp	HP
+rb_wave	ONDA
+rb_dead	MORREU
+rb_exit	Fugir e voltar
+rb_backT	O CHIP CALA-SE
+rb_back	O chefe está morto e o chip está calado. Mas um pequeno sinal ainda pisca lá dentro... poderá ouvi-lo mais uma vez quando chegar à saída.
+rb_fled	O chip cala-se. A esfera caída continua lá.
+ch2To3.0	O portão de ferro abriu-se de par em par. Mas lá fora não havia salvação.
+ch2To3.1	Atrás da mansão estendia-se uma floresta sem fim: luar, folhas molhadas, ramos podres.
+ch2To3.2	O zumbido do Gulyabani já não vinha do jardim, mas de entre as árvores. Ele conhecia esta floresta melhor do que você.
+ch2To3.3	O caminho para a aldeia perdia-se na escuridão. Sem as lanternas do caminho, não há saída.
+ch3To4.0	A terceira lanterna acendeu. As árvores recuaram e surgiram as pedras da velha estrada da aldeia.
+ch3To4.1	Ao longe, casas de telhados caídos... Ninguém tinha deixado esta aldeia. Esvaziara-se numa única noite.
+ch3To4.2	No vento, ouviu o seu próprio nome.
+ch3ToMan.0	O sussurro do homem ferido ficou-lhe no ouvido: 'Esperarei no fim do caminho.'
+ch4To5.0	A porta de ferro da cripta rangeu. Do fundo subiram frio, terra e sebo antigo.
+ch4To5.1	Degraus de pedra desciam para a escuridão. Centenas de marcas de mãos nas paredes, todas arrastadas para baixo.
+ch4To5.2	Este era o covil do Gulyabani. E ele não estava à sua espera... estava em casa.
+ch3NoteLore.0	★ O DIÁRIO DO CAÇADOR ★\n'Havia três lanternas no caminho; os aldeões acendiam-nas todos os crepúsculos. No dia em que deixaram de o fazer, o Gulyabani começou a percorrer a estrada.'
+ch3NoteLore.1	★ A ESFERA CAÍDA ★\nNo canto nordeste caiu uma bola do céu. Os aldeões chamaram-lhe 'Robalien'. Coisas estranhas acontecem a quem lhe toca...
+ch3NoteLore.2	★ DO BOLSO DO HOMEM FERIDO ★\n'Preso numa armadilha, ninguém vem. Se alguém vier, que o ajude; quem fica sozinho no escuro é sempre a sua primeira refeição.'
+ch4NoteLore.0	★ O SELO DO CHEFE DA ALDEIA ★\n'Os caçadores de tesouros que tiraram o anel da sepultura do Gulyabani perderam a aldeia por isso. Quem toca numa sepultura, ela faz regressar.'
+ch4NoteLore.1	★ A NOTA DO IMAME ★\n'O amuleto tem três peças: uma na floresta, duas na aldeia. Juntas, podem selá-lo. Mas não sem respeito.'
+ch4NoteLore.2	★ REGISTO DA ALDEIA ★\n'O ouro no baú do chefe da aldeia está amaldiçoado. Quem o levar, o Gulyabani segue-lhe o rasto nessa noite.'
+ch5NoteLore.0	★ ESCRITO NA PAREDE ★\n'Quatro caminhos: Fugir. Queimar. Selar. Ou tomar o lugar dele. Quem usa o anel julga-se um guardião.'
+ch5NoteLore.1	★ A ÚLTIMA PÁGINA ★\n'Para que ele descanse: o amuleto inteiro, prova de misericórdia e nada roubado. E quem não conhece o passado falhará.'
+endname_escape	FUGA
+endhint_escape	Saia do covil sem alterar nada.
+end_escape.0	Subiu as escadas a correr. O ar frio bateu-lhe no rosto.
+end_escape.1	A porta do covil bateu atrás de si. O Gulyabani uivou, mas não o seguiu.
+end_escape.2	Sobreviveu. Mas e o que deixou para trás?
+end_escape.3	A noite acabou. Mas ele ainda está lá em baixo.
+endname_alone	SOZINHO
+endhint_alone	Abandone o homem ferido na floresta e fuja.
+end_alone.0	Subiu as escadas. Lembrou-se da respiração do homem que deixou na floresta.
+end_alone.1	Caminhou até ao amanhecer. De volta à civilização, não contou a ninguém o que aconteceu.
+end_alone.2	Todas as noites ouve o seu nome no vento. Desta vez não é ele. É a sua consciência.
+end_alone.3	Viveu. Mas está sozinho.
+endname_two	DOIS SOBREVIVENTES
+endhint_two	Salve o homem ferido e fujam juntos.
+end_two.0	Encontrou-o no topo das escadas: o homem ferido, com a perna ligada e uma lanterna a arder com o óleo que lhe deu.
+end_two.1	'Não me abandonou', disse ele. 'Eu não o abandonarei.'
+end_two.2	Ombro com ombro, caminharam em direção à primeira luz da manhã.
+end_two.3	Dois entraram, dois saíram. Nesta casa, isso é raro.
+endname_greed	GANÂNCIA
+endhint_greed	Leve o ouro do chefe da aldeia e fuja.
+end_greed.0	O ouro nos seus bolsos pesava e tilintava a cada passo. Ainda assim, escapou.
+end_greed.1	Na noite em que começou a contar o ouro em casa, ouviu uma respiração pesada à porta.
+end_greed.2	O Gulyabani segue o rasto de tudo o que é roubado.
+end_greed.3	O ouro ainda brilha. Você não.
+endname_betrayal	TRAIÇÃO
+endhint_betrayal	Salve o homem ferido e depois leve o ouro.
+end_betrayal.0	O homem ferido saiu consigo. E ouviu o ouro nos seus bolsos.
+end_betrayal.1	'Metade é minha', disse ele ao princípio. Depois: 'É tudo meu.'
+end_betrayal.2	Acordou sozinho à beira da floresta antes do amanhecer. Tinha os bolsos vazios. Ao seu lado, um bilhete: 'Obrigado pelo óleo.'
+end_betrayal.3	No escuro, tanto a bondade como a ganância exigem o seu preço.
+endname_ash	CINZAS
+endhint_ash	Queime os ossos no caixão com duas latas de óleo.
+end_ash.0	Empurrou a tampa do caixão. A coisa lá dentro jazia como um esqueleto seco... mas as órbitas seguiam-no.
+end_ash.1	Despejou duas latas de óleo e atirou a lanterna.
+end_ash.2	As chamas subiram até ao teto. O grito do Gulyabani ecoou pelo covil e depois cessou.
+end_ash.3	Restou o cheiro a cinza e um silêncio que ninguém soube explicar.
+endname_guardian	O NOVO GUARDIÃO
+endhint_guardian	Pegue no anel da sepultura e use-o junto ao caixão.
+end_guardian.0	No momento em que enfiou o anel, algo frio encheu-lhe as veias.
+end_guardian.1	Os ossos desfizeram-se em pó. Tinha tomado o lugar do Gulyabani, e compreendeu-o tarde demais.
+end_guardian.2	Os seus dedos alongaram-se. A sua voz transformou-se num zumbido na garganta.
+end_guardian.3	Agora é você quem se ergue. A próxima vítima é quem abrir esta porta a seguir.
+endname_seal	O SELO
+endhint_seal	Sele o caixão com as três peças do amuleto.
+end_seal.0	Encaixou as três peças do amuleto nas cavidades do caixão. Uma luz verde correu de pedra em pedra.
+end_seal.1	A tampa fechou-se com estrondo. Ouviram-se arranhões lá dentro, depois cessaram.
+end_seal.2	O Gulyabani dorme. Mas os selos enfraquecem a cada século.
+end_seal.3	A aldeia dormirá em paz esta noite.
+endname_peace	PAZ
+endhint_peace	Sele-o sem ter roubado nada, tendo aprendido o passado, salvo o homem ferido e completado o amuleto.
+end_peace.0	Colocou o amuleto sobre o caixão. Desta vez a luz verde ardeu calma, não zangada.
+end_peace.1	A sombra do Gulyabani apareceu junto ao caixão. A sua mão estendeu-se para o seu ombro, não com dureza, mas como uma despedida.
+end_peace.2	'A minha sepultura não foi perturbada', sussurrou. 'O meu nome foi lembrado. Posso partir.'
+end_peace.3	Ergueu-se um zumbido e o covil mergulhou no silêncio. Pela primeira vez em anos, a oração da alvorada da aldeia foi lida em paz.
+endname_stars	ALÉM DAS ESTRELAS
+endhint_stars	Mate o chefe Robalien e siga o sinal do chip.
+end_stars.0	À saída sentiu o chip latejar. O céu rasgou-se com luz ciano.
+end_stars.1	Uma nave pairava sobre a floresta. À porta estava o homem que fora levado antes de si.
+end_stars.2	'Mataste o chefe', disse ele. 'Eu já te tinha encontrado. Vem, tens muito a relatar.'
+end_stars.3	O Gulyabani ficou muito para trás. À frente há uma história muito maior.
+ach_0	Curioso
+ach_0_d	Abra a sua primeira gaveta, armário ou baú.
+ach_1	Suster a Respiração
+ach_1_d	Esconda-se num guarda-roupa ou num arbusto.
+ach_2	Fora da Mansão
+ach_2_d	Conclua o capítulo 1.
+ach_3	O Portão do Jardim
+ach_3_d	Conclua o capítulo 2.
+ach_4	A Sepultura Desperta
+ach_4_d	Testemunhe o Gulyabani erguer-se da sua sepultura.
+ach_5	Através da Floresta
+ach_5_d	Conclua o capítulo 3.
+ach_6	Portador da Luz
+ach_6_d	Acenda as três lanternas do caminho.
+ach_7	Segredo da Aldeia
+ach_7_d	Conclua o capítulo 4.
+ach_8	Misericórdia
+ach_8_d	Salve o homem ferido.
+ach_9	Coração Frio
+ach_9_d	Deixe o homem ferido entregue à sua sorte.
+ach_10	Ganancioso
+ach_10_d	Leve o ouro do chefe da aldeia.
+ach_11	Anel Proibido
+ach_11_d	Leve o anel da sepultura.
+ach_12	Amuleto Completo
+ach_12_d	Encontre as três peças do amuleto.
+ach_13	Historiador
+ach_13_d	Leia 12 notas numa só partida.
+ach_14	Mestre dos Braseiros
+ach_14_d	Acenda os três braseiros no covil.
+ach_15	Primeiro Final
+ach_15_d	Chegue a qualquer final.
+ach_16	Cinco Caminhos
+ach_16_d	Veja 5 finais diferentes.
+ach_17	Todos os Finais
+ach_17_d	Veja todos os finais.
+ach_18	Sem Sombra
+ach_18_d	Conclua um capítulo sem nunca se esconder.
+ach_19	Destemido
+ach_19_d	Conclua o jogo em Insano.
+ach_20	Processo Aberto
+ach_20_d	Encontre o segredo dos Processos Arquivados.
+ach_21	Chefe Morto
+ach_21_d	Derrote o chefe Robalien.
+p_stairs	Usar as escadas
+stairsUp	Subiu ao andar de cima.
+stairsDown	Desceu ao rés-do-chão.
+needVaultKey	A porta revestida a aço está trancada. A chave não está neste andar... deve estar lá em cima.
+it_kapi_v	CHAVE DA SALA-FORTE
+it_kapi_v_d	A chave fina de dois dentes da porta revestida a aço. Estava num móvel empoeirado no andar de cima.
+it_bos_a	SELO PARTIDO
+it_bos_a_d	Metade de um selo de cera partido com um brasão de família.
+it_bos_b	FOTOGRAFIA DESBOTADA
+it_bos_b_d	Os rostos desvaneceram-se. Só resta uma data no verso.
+it_bos_c	VELA PODRE
+it_bos_c_d	Meio derretida, ainda cheira a sebo.
+it_bos_d	MEDALHA VELHA
+it_bos_d_d	Latão embaciado. A inscrição é ilegível.
+it_bos_e	FRASCO DE REMÉDIO VAZIO
+it_bos_e_d	O rótulo descolou-se. Um cheiro amargo persiste lá dentro.
+it_bos_f	CARTA RASGADA
+it_bos_f_d	Só uma linha é legível: 'Nunca desças as escadas.'
+padw_title	CONFIGURAÇÃO DO COMANDO
+padw_btn	Configurar comando
+padw_none	Nenhum comando encontrado. Ligue-o por USB (ou emparelhe por Bluetooth) e abra este ecrã de novo. Depois de ligar, prima qualquer botão do comando.
+padw_esc	ESC / voltar: sair
+padw_go	Faça-o agora
+padw_wait	Largue o comando e aguarde...
+padw_skip	Se o seu comando não tiver isto: ENTER / ESPAÇO / clique para saltar · ESC: cancelar
+padw_done	Configuração concluída! Experimente agora os analógicos e os botões.
+padw_hint	Comando detetado mas não reconhecido: Definições > Controlos > Configurar comando
+padw_0	Empurre o ANALÓGICO ESQUERDO (ou D-pad) para CIMA
+padw_1	Empurre o ANALÓGICO ESQUERDO (ou D-pad) para a DIREITA
+padw_2	Empurre o ANALÓGICO DIREITO para CIMA (salte se não tiver)
+padw_3	Empurre o ANALÓGICO DIREITO para a DIREITA (salte se não tiver)
+padw_4	Prima o botão VIRAR À ESQUERDA
+padw_5	Prima o botão VIRAR À DIREITA
+padw_6	Prima o botão INTERAGIR / CONFIRMAR
+padw_7	Prima o botão VOLTAR / AGACHAR
+padw_8	Prima o botão do CANDEEIRO
+padw_9	Prima o botão REABASTECER PILHA (salte se não tiver)
+padw_10	Prima o botão CORRER (salte se não tiver)
+padw_11	Prima o botão PAUSA / START
+padw_s0	INTERAGIR
+padw_s1	VOLTAR
+padw_s2	X
+padw_s3	CANDEEIRO
+padw_s4	PILHA
+padw_s5	RT1
+padw_s6	CORRER
+padw_s7	START
+padw_s8	↑
+padw_s9	→
+padw_s10	↓
+padw_s11	←
+padw_s12	◄ VIRAR
+padw_s13	VIRAR ►
+noReturn	Nunca mais ponho lá os pés.
+cs_intro.0	Muhiddin|Muhsin, os aldeões dizem para nos mantermos longe daquela mansão. Chamam-lhe amaldiçoada.
+cs_intro.1	Muhsin|As maldições nunca incomodam o bolso de um pobre, Muhiddin. Dizem que lá dentro há um tesouro.
+cs_intro.2	Ahmed|Se há tesouro, também há um guardião. Até o vento sussurra nesta floresta.
+cs_intro.3	Muhsin|Acendam as lanternas. Esta noite ou voltamos ricos, ou não voltamos de todo.
+cs_intro.4	Ahmed|Muhsin... ouviste aquilo? Isso não é o vento.
+cs_intro.5	Muhsin|Silêncio, e continua a andar. Estou mesmo atrás de ti.
+darkForest	A escuridão é densa demais. Não posso seguir sem acender os três lampiões.
+it_flint	PEDERNEIRA
+it_flint_d	Uma pederneira seca de borda afiada. Faísca ao bater no aço.
+it_tinder	ISCA
+it_tinder_d	Um pedaço de isca seco e macio. Pega a faísca na hora.
+needFire	Não tenho com que acender fogo. Preciso de pederneira e isca.
+loadSubCh6	Igreja em ruínas
+loadSubCh7	Mina de carvão
+loadSubCh8	Hospital abandonado
+loadSubCh9	Caverna de gelo
+loadSubCh10	O coração do Gulyabani
+ch5To6.0	Saíste do covil do Gulyabani, mas o subterrâneo não acabava ali. As escadas levaram-te mais fundo, às ruínas de uma velha igreja.
+ch5To6.1	A fria luz da lua que entrava pela cúpula iluminava velas espalhadas. Desta vez ele também era mais rápido.
+ch6To7.0	O sino da igreja tocou sozinho. Atrás de uma porta partida subia cheiro de carvão e humidade.
+ch6To7.1	As galerias da mina estreitavam. No escuro ouvias a respiração dele.
+ch7To8.0	No fim da mina havia luz, mas uma luz branca e morta. O corredor de um hospital abandonado estendia-se à frente.
+ch7To8.1	Atrás de cada porta, o mesmo sussurro: «Ainda estás aqui.»
+ch8To9.0	Um vento frio soprou da cave do hospital. As paredes estavam geladas e a tua respiração virava névoa.
+ch8To9.1	O Gulyabani já te ouvia de mais longe. Cada passo tinha o seu preço.
+ch9To10.0	Sob o gelo algo batia: lento, pesado, vivo. Um coração.
+ch9To10.1	A casa do Gulyabani ficava por cima deste lugar. Agora, pela última vez, descias ao seu coração.

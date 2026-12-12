@@ -1,0 +1,376 @@
+disc_title	WARNUNG
+disc_1	Dieses Spiel enthält Schreckmomente, laute Geräusche, Blut und verstörende Bilder.
+disc_2	Flackerndes Licht kann bei lichtempfindlichen Menschen Anfälle auslösen. Hör sofort auf, wenn dir schwindelig oder unwohl wird.
+disc_3	Nicht empfohlen bei Herzerkrankungen und in der Schwangerschaft.
+disc_4	Handlung und Figuren sind erfunden. Der Gulyabani ist von Volkserzählungen inspiriert.
+disc_tag	Setz die Kopfhörer auf und mach das Licht aus. Ob du dich bei Geräuschen hinter dir umdrehst, liegt bei dir.
+disc_ok	VERSTANDEN, WEITER
+gulaModel	Gulyabani-Darstellung
+gulaClassic	Klassisch 2D
+graveSub	Ein aufgerissenes Grab... Von hier also erhebt sich der Gulyabani jede Nacht.
+quit	BEENDEN
+set_audio	AUDIO
+set_gfx	GRAFIK
+set_ctrl	STEUERUNG
+master	Gesamtlautstärke
+music	Musik
+sfx	Effekte
+fullscreen	Vollbild
+winsize	Fenstergröße
+vsync	VSync
+fps	FPS-Limit
+rscale	Renderauflösung
+fov	Sichtfeld
+brightness	Helligkeit
+grain	Filmkorn
+subtitles	Untertitel
+sens	Blickempfindlichkeit
+inverty	Y-Achse invertieren
+reset	Tasten zurücksetzen
+on	AN
+off	AUS
+unlimited	UNBEGRENZT
+presskey	Drücke eine Taste… (ESC: abbrechen)
+act_0	Vorwärts
+act_1	Rückwärts
+act_2	Links
+act_3	Rechts
+act_4	Rennen / Luft anhalten
+act_5	Ducken
+act_6	Interagieren
+act_7	Lampe
+act_8	Lampe auffüllen
+padhelp	Controller: linker Stick bewegen · rechter Stick umsehen · A interagieren · B ducken · Y Lampe · LB auffüllen · RT rennen / Luft anhalten · START Pause
+holdbreath	[ {k} ] LUFT ANHALTEN
+breath	ATEM
+continue_hint	Weiter: ENTER / A
+skip_hint	Überspringen: ENTER / A
+secretMenu	• AKTE KALT
+secretHint	Der rote Drache zeigt sich nur im Dunkeln, und nur denen, die niederknien.
+cf_sub	Fall: „Roter Drache“
+cf_l1	ERSTER BERICHT
+cf_t1	TATORT: VILLA KORHAN
+cf_b1	Opfer: Vedat Korhan (55), tot in seinem Arbeitszimmer aufgefunden.\n\nIm Raum: ein zerbrochenes Weinglas und eine Jadestatue, der Rote Drache.\n\nSeine schwarzen Lederhandschuhe liegen im Mülleimer.
+cf_l2	POLIZEI 1887
+cf_t2	AUSSAGE EINES SCHATZSUCHERS
+cf_b2	„An der dunkelsten Wand des Hauses sah ich einen Jadedrachen. Selbst der Gulyabani hielt sich von ihm fern.\n\nMein Freund berührte ihn mit bloßen Händen. Den Morgen hat er nicht mehr gesehen.“\n\nVermerk des Schreibers: Die Statue wurde an einen Kaufmann namens Korhan verkauft.
+cf_l3	ARCHIV
+cf_t3	TRAGÖDIE IN DER FAMILIE KORHAN (1999)
+cf_b3	Hikmet Korhan starb bei einem verdächtigen Brand.\n\nDie einzige Person am Unglücksort war der Familienanwalt, damals noch Referendar.\n\nNur ein Gegenstand überstand das Feuer: eine Jadestatue.
+cf_l4	GEHEIM
+cf_t4	NOTIZ AN DEN ERMITTLER
+cf_b4	Wenn du diese Akte gefunden hast, weißt du, wie man im Dunkeln sucht.\n\nDer Fall ist nicht abgeschlossen. Die Wahrheit liegt nie an der Oberfläche.\n\nCOLD FILES — Destroy Games
+cf_site	DIE COLD-FILES-SEITE ÖFFNEN
+cf_back	ZURÜCK ZUR VILLA
+flashes	Blitzeffekte
+p_drawer	Schublade öffnen
+p_chest	Truhe öffnen
+p_cabinet	Schrank öffnen
+p_take	Nehmen
+p_hide	Verstecken
+p_door	Tür versuchen
+p_note	Notiz lesen
+p_ring	Ring betrachten
+p_lantern	Laterne anzünden
+p_brazier	Feuerschale entzünden
+p_man	Mit dem Verwundeten sprechen
+p_pod	Die gefallene Kugel berühren
+p_coffin	Dem Sarg nähern
+p_gold	Die Truhe öffnen
+needLanterns	Das Tor ist verschlossen. Der Weg öffnet sich erst, wenn alle drei Laternen brennen.
+needHalves	Die Gruft ist verschlossen. Du brauchst beide Hälften des Schlüssels.
+needBraziers	Das Siegel ist unversehrt. Entzünde alle drei Feuerschalen.
+lanternLit	Laterne angezündet
+brazierLit	Feuerschale entzündet
+lanternsAllT	DER WEG ÖFFNET SICH
+lanternsAll	Alle drei Laternen brennen. Das Dorftor lässt sich nun öffnen. Doch das Licht hat die Aufmerksamkeit des Gulyabani geweckt!
+braziersAllT	DAS SIEGEL BRICHT
+braziersAll	Drei Feuerschalen brennen. Die Sargkammer und die Ausgangstreppe sind entriegelt. Der Bau erzittert!
+manSavedT	DER VERWUNDETE
+manSaved	Du hast Öl über seine Wunde gegossen. „Danke… Ich warte am Ende des Weges“, sagte er.
+manLeftT	GEWISSEN
+manLeft	Du hast ihm den Rücken gekehrt. Sein Atem verklang in der Dunkelheit.
+goldTaken	Das Gold steckt in deiner Tasche. Etwas beobachtet dich!
+ringTaken	Du hast den Ring genommen. Die Erde bebte, und der Gulyabani heulte vor Wut!
+halvesDone	Die Hälften passen zusammen: der Schlüssel zur Gruft!
+it_battery	LAMPENÖL
+it_battery_d	Eine volle Kanne Lampenöl. Für deine Laterne oder für etwas anderes.
+it_half_a	SCHLÜSSELHÄLFTE (A)
+it_half_a_d	Der Griff eines zerbrochenen Eisenschlüssels. Ohne die andere Hälfte nutzlos.
+it_half_b	SCHLÜSSELHÄLFTE (B)
+it_half_b_d	Das gezahnte Ende eines Schlüssels. Mit der anderen Hälfte vereint öffnet er die Gruft.
+it_amulet_a	AMULETTTEIL (I)
+it_amulet_a_d	Ein Stück eines alten Amuletts mit einem grünen Stein. Es summt, kalt und leise.
+it_amulet_b	AMULETTTEIL (II)
+it_amulet_b_d	Das zweite Stück des Amuletts. Es wird warm, wenn man es dem ersten nähert.
+it_amulet_c	AMULETTTEIL (III)
+it_amulet_c_d	Das dritte Stück. Zusammen könnten die drei etwas bannen.
+hudAmulet	Amulett
+creditsThanks	BESONDERER DANK
+obj_lanterns	Wegelaternen
+obj_gate	Zum Dorftor gehen
+obj_halves	Schlüsselhälften der Gruft
+obj_crypt	Zur Gruftür gehen
+obj_braziers	Feuerschalen
+obj_final	Zum Sarg gehen oder verschwinden
+loadSubCh3	Der Wald
+loadSubCh4	Das verlassene Dorf
+loadSubCh5	Der Bau des Gulyabani
+loadHint3	Entzünde die Wegelaternen. Bleib im Schatten der Bäume.
+loadHint4	Finde beide Hälften des Gruftschlüssels. Die Häuser sind nicht sicherer als der Wald.
+loadHint5	Entzünde die drei Feuerschalen. Dann entscheide: fliehen, verbrennen, versiegeln… oder seinen Platz einnehmen.
+m_chapters	KAPITEL
+m_endings	ENDEN
+m_ach	ERFOLGE
+chapters_hint	Spiele ein Kapitel mit den Entscheidungen nach, die du beim ersten Betreten hattest. Andere Entscheidungen führen zu anderen Enden.
+endLabel	ENDE
+sum_man	Der Verwundete
+sum_man_saved	gerettet
+sum_man_left	im Stich gelassen
+sum_man_none	nie getroffen
+sum_ring	Der Grabring
+sum_gold	Das Gold des Dorfvorstehers
+sum_taken	genommen
+sum_nottaken	unberührt gelassen
+sum_amulet	Amulettteile
+sum_notes	Gelesene Notizen
+sum_found	Gefundene Enden
+sum_replay	Jede Entscheidung verändert das Ende.
+ach_unlocked	ERFOLG FREIGESCHALTET
+c_man	Ein Verwundeter lehnt an einem Baum, sein Bein in einer Falle gefangen. „Bitte… wenn du Lampenöl hast, gieß es auf die Wunde. Dann kann ich wieder gehen.“
+c_gold	Die Truhe des Dorfvorstehers ist voll glänzenden Goldes. Doch die Aufzeichnungen sagen, das Gold sei verflucht.
+c_ring	Am Rand der Erde glänzt ein Ring mit rotem Stein. Er gehört ganz offensichtlich zum Grab.
+c_coffin	Drei Mulden zeichnen den steinernen Sarg, und unter dem Deckel ertönt ein Röcheln… Entscheide dich.
+c_exit	Du erreichst den Ausgang. Der Chip in deinem Kopf pocht, und am Himmel flackert ein cyanfarbenes Licht.
+o_man_help	Ihm helfen (verbraucht 1 Lampenöl)
+o_man_leave	Ihn zurücklassen
+o_back	Vergiss es
+o_need_oil	kein Lampenöl
+o_gold_take	Das Gold nehmen
+o_gold_leave	Liegen lassen
+o_ring_take	Den Ring nehmen
+o_ring_leave	Liegen lassen
+o_cof_seal	Das Amulett einsetzen und versiegeln
+o_cof_burn	Die Knochen verbrennen (2 Lampenöl)
+o_cof_ring	Den Ring anstecken
+o_need0	benötigt drei Amulettteile
+o_need1	benötigt 2 Lampenöl
+o_need2	du hast keinen Ring
+o_exit_road	Den Dorfweg nehmen
+o_exit_chip	Dem Signal des Chips folgen
+rb_from	NACHRICHT VOM CHIP  ·  Absender unbekannt
+rb_msg	Kumpel, die Aliens haben dich entführt und dir einen Chip eingesetzt. Los, erledige den Boss. Dann such mich und sag mir Bescheid.
+rb_keys	WASD: bewegen  ·  Maus: zielen  ·  Linksklick / SPACE: feuern  ·  SHIFT: rennen  ·  ESC: fliehen
+rb_win	BOSS TOT
+rb_win2	Das Spiel ist vorbei. So einfach war dieses Spiel.\n\nJetzt such ihn und sag es ihm.
+rb_hp	HP
+rb_wave	WELLE
+rb_dead	DU BIST GESTORBEN
+rb_exit	Fliehen und zurückgehen
+rb_backT	DER CHIP VERSTUMMT
+rb_back	Der Boss ist tot, und der Chip ist still. Doch tief in dir blinkt noch ein winziges Signal… vielleicht hörst du es am Ausgang noch einmal.
+rb_fled	Der Chip verstummt. Die gefallene Kugel liegt noch immer dort.
+ch2To3.0	Das eiserne Tor schwang weit auf. Doch draußen wartete keine Rettung.
+ch2To3.1	Hinter der Villa erstreckte sich ein endloser Wald: Mondlicht, nasses Laub, morsche Äste.
+ch2To3.2	Das Dröhnen des Gulyabani kam nun nicht mehr aus dem Garten, sondern zwischen den Bäumen hervor. Er kannte diesen Wald besser als du.
+ch2To3.3	Der Weg zum Dorf war in der Dunkelheit verloren. Ohne die Wegelaternen gibt es keinen Ausweg.
+ch3To4.0	Die dritte Laterne fing Feuer. Die Bäume wichen zurück, und die Steine des alten Dorfwegs tauchten auf.
+ch3To4.1	In der Ferne Häuser mit eingestürzten Dächern… Niemand hatte dieses Dorf verlassen. Es hatte sich in einer einzigen Nacht geleert.
+ch3To4.2	Im Wind hörtest du deinen eigenen Namen.
+ch3ToMan.0	Das Flüstern des Verwundeten blieb dir im Ohr: „Ich warte am Ende des Weges.“
+ch4To5.0	Die Eisentür der Gruft ächzte. Kälte, Erde und alter Talg stiegen von unten empor.
+ch4To5.1	Steinstufen führten hinab in die Finsternis. An den Wänden hunderte Handabdrücke, alle nach unten gezogen.
+ch4To5.2	Das war der Bau des Gulyabani. Und er wartete nicht auf dich… er war zu Hause.
+ch3NoteLore.0	★ DAS LOGBUCH DES JÄGERS ★\n„Es gab drei Wegelaternen; die Dorfbewohner zündeten sie jeden Abend an. Am Tag, als sie damit aufhörten, begann der Gulyabani den Weg zu beschreiten.“
+ch3NoteLore.1	★ DIE GEFALLENE KUGEL ★\nIm Nordosten fiel eine Kugel vom Himmel. Die Dorfbewohner nannten sie „Robalien“. Seltsames geschieht mit jedem, der sie berührt…
+ch3NoteLore.2	★ AUS DER TASCHE DES VERWUNDETEN ★\n„In einer Falle gefangen, kommt niemand. Falls doch jemand kommt, soll er helfen; wer allein im Dunkeln bleibt, ist immer seine erste Mahlzeit.“
+ch4NoteLore.0	★ DAS SIEGEL DES DORFVORSTEHERS ★\n„Die Schatzsucher, die den Ring aus dem Grab des Gulyabani nahmen, verloren dafür das Dorf. Wer ein Grab berührt, kehrt zurück.“
+ch4NoteLore.1	★ DIE NOTIZ DES IMAMS ★\n„Das Amulett besteht aus drei Teilen: eins im Wald, zwei im Dorf. Gemeinsam können sie ihn versiegeln. Aber nicht ohne Respekt.“
+ch4NoteLore.2	★ DORFCHRONIK ★\n„Das Gold in der Truhe des Dorfvorstehers ist verflucht. Wer es nimmt, den spürt der Gulyabani in derselben Nacht auf.“
+ch5NoteLore.0	★ SCHRIFT AN DER WAND ★\n„Vier Wege: Fliehen. Verbrennen. Versiegeln. Oder seinen Platz einnehmen. Wer den Ring trägt, hält sich für einen Wächter.“
+ch5NoteLore.1	★ DIE LETZTE SEITE ★\n„Damit er ruhen kann: das ganze Amulett, ein Beweis der Gnade und nichts Gestohlenes. Und wer die Vergangenheit nicht kennt, wird scheitern.“
+endname_escape	FLUCHT
+endhint_escape	Verlasse den Bau, ohne etwas zu verändern.
+end_escape.0	Du bist die Treppe hinaufgerannt. Kalte Luft schlug dir ins Gesicht.
+end_escape.1	Die Tür des Baus fiel hinter dir ins Schloss. Der Gulyabani heulte, folgte dir aber nicht.
+end_escape.2	Du hast überlebt. Aber was ist mit dem, was du zurückgelassen hast?
+end_escape.3	Die Nacht ist vorüber. Doch es ist noch immer dort unten.
+endname_alone	ALLEIN
+endhint_alone	Lass den Verwundeten im Wald zurück und fliehe.
+end_alone.0	Du stiegst die Treppe hinauf. Du erinnertest dich an den Atem des Mannes, den du im Wald zurückgelassen hattest.
+end_alone.1	Du liefst bis zum Morgengrauen. Zurück in der Zivilisation erzähltest du niemandem, was geschehen war.
+end_alone.2	Jede Nacht hörst du deinen Namen im Wind. Diesmal ist es nicht er. Es ist dein Gewissen.
+end_alone.3	Du hast gelebt. Aber du bist allein.
+endname_two	ZWEI ÜBERLEBENDE
+endhint_two	Rette den Verwundeten und flieht gemeinsam.
+end_two.0	Du fandest ihn oben an der Treppe: den Verwundeten, das Bein verbunden, eine Laterne brannte mit dem Öl, das du ihm gegeben hattest.
+end_two.1	„Du hast mich nicht im Stich gelassen“, sagte er. „Ich lasse dich auch nicht im Stich.“
+end_two.2	Schulter an Schulter gingt ihr dem ersten Licht des Morgens entgegen.
+end_two.3	Zwei gingen hinein, zwei kamen heraus. In diesem Haus ist das eine Seltenheit.
+endname_greed	GIER
+endhint_greed	Nimm das Gold des Dorfvorstehers und renne.
+end_greed.0	Das Gold in deinen Taschen war schwer und klimperte bei jedem Schritt. Trotzdem bist du entkommen.
+end_greed.1	In der Nacht, als du zu Hause das Gold zu zählen begannst, hörtest du schweres Atmen vor der Tür.
+end_greed.2	Der Gulyabani spürt alles auf, was gestohlen wurde.
+end_greed.3	Das Gold glänzt noch immer. Du nicht mehr.
+endname_betrayal	VERRAT
+endhint_betrayal	Rette den Verwundeten und nimm dann das Gold.
+end_betrayal.0	Der Verwundete kam mit dir heraus. Und er hörte das Gold in deinen Taschen.
+end_betrayal.1	„Die Hälfte gehört mir“, sagte er zuerst. Dann: „Alles gehört mir.“
+end_betrayal.2	Du erwachtest vor der Dämmerung allein am Waldrand. Deine Taschen waren leer. Neben dir ein Zettel: „Danke für das Öl.“
+end_betrayal.3	In der Dunkelheit fordern sowohl Güte als auch Gier ihren Preis.
+endname_ash	ASCHE
+endhint_ash	Verbrenne die Knochen im Sarg mit zwei Kannen Öl.
+end_ash.0	Du schobst den Sargdeckel zurück. Das Wesen darin lag da wie ein trockenes Skelett… doch seine Augenhöhlen folgten dir.
+end_ash.1	Du gossest zwei Kannen Öl aus und warfst deine Laterne.
+end_ash.2	Flammen schlugen bis zur Decke. Der Schrei des Gulyabani hallte durch den Bau, dann verstummte er.
+end_ash.3	Zurück blieben der Geruch von Asche und eine Stille, die niemand erklären konnte.
+endname_guardian	DER NEUE WÄCHTER
+endhint_guardian	Nimm den Ring aus dem Grab und trage ihn am Sarg.
+end_guardian.0	In dem Moment, als du den Ring ansteckten, durchströmte etwas Kaltes deine Adern.
+end_guardian.1	Die Knochen zerfielen zu Staub. Du hattest den Platz des Gulyabani eingenommen und verstandest es viel zu spät.
+end_guardian.2	Deine Finger wurden länger. Deine Stimme wurde zu einem Dröhnen in deiner Kehle.
+end_guardian.3	Nun bist du es, der sich erhebt. Das nächste Opfer ist, wer als Nächstes diese Tür öffnet.
+endname_seal	DAS SIEGEL
+endhint_seal	Versiegle den Sarg mit allen drei Amulettteilen.
+end_seal.0	Du setztest die drei Amulettteile in die Mulden des Sargs. Grünes Licht lief von Stein zu Stein.
+end_seal.1	Der Deckel schlug zu. Von innen kam ein Kratzen, dann hörte es auf.
+end_seal.2	Der Gulyabani schläft. Doch Siegel schwächen sich einmal im Jahrhundert.
+end_seal.3	Das Dorf wird heute Nacht ruhig schlafen.
+endname_peace	FRIEDEN
+endhint_peace	Versiegle ihn, ohne etwas gestohlen zu haben, nachdem du die Vergangenheit erfahren, den Verwundeten gerettet und das Amulett vervollständigt hast.
+end_peace.0	Du legtest das Amulett auf den Sarg. Diesmal brannte das grüne Licht ruhig, nicht zornig.
+end_peace.1	Der Schatten des Gulyabani erschien am Sarg. Seine Hand griff nach deiner Schulter, nicht hart, sondern wie ein Abschied.
+end_peace.2	„Mein Grab blieb unberührt“, flüsterte er. „Mein Name wurde in Erinnerung behalten. Ich kann gehen.“
+end_peace.3	Ein Dröhnen stieg auf, und der Bau versank in Stille. Zum ersten Mal seit Jahren wurde das Morgengebet des Dorfes in Frieden gesprochen.
+endname_stars	JENSEITS DER STERNE
+endhint_stars	Besiege den Robalien-Boss und folge dem Signal des Chips.
+end_stars.0	Am Ausgang spürtest du den Chip pochen. Der Himmel riss auf in cyanfarbenem Licht.
+end_stars.1	Ein Schiff schwebte über dem Wald. An seiner Tür stand der Mann, der vor dir entführt worden war.
+end_stars.2	„Du hast den Boss getötet“, sagte er. „Ich hatte dich schon gefunden. Komm, du hast viel zu berichten.“
+end_stars.3	Der Gulyabani liegt weit hinter dir. Vor dir liegt eine weitaus größere Geschichte.
+ach_0	Neugierig
+ach_0_d	Öffne deine erste Schublade, deinen ersten Schrank oder deine erste Truhe.
+ach_1	Luft anhalten
+ach_1_d	Versteck dich in einem Kleiderschrank oder einem Busch.
+ach_2	Raus aus der Villa
+ach_2_d	Schließe Kapitel 1 ab.
+ach_3	Das Gartentor
+ach_3_d	Schließe Kapitel 2 ab.
+ach_4	Das Grab erwacht
+ach_4_d	Werde Zeuge, wie sich der Gulyabani aus seinem Grab erhebt.
+ach_5	Durch den Wald
+ach_5_d	Schließe Kapitel 3 ab.
+ach_6	Lichtbringer
+ach_6_d	Entzünde alle drei Wegelaternen.
+ach_7	Geheimnis des Dorfes
+ach_7_d	Schließe Kapitel 4 ab.
+ach_8	Gnade
+ach_8_d	Rette den Verwundeten.
+ach_9	Kaltes Herz
+ach_9_d	Überlasse den Verwundeten seinem Schicksal.
+ach_10	Habgierig
+ach_10_d	Nimm das Gold des Dorfvorstehers.
+ach_11	Verbotener Ring
+ach_11_d	Nimm den Ring aus dem Grab.
+ach_12	Amulett vollständig
+ach_12_d	Finde alle drei Amulettteile.
+ach_13	Historiker
+ach_13_d	Lies 12 Notizen in einem Durchgang.
+ach_14	Meister der Feuerschalen
+ach_14_d	Entzünde die drei Feuerschalen im Bau.
+ach_15	Erstes Ende
+ach_15_d	Erreiche ein beliebiges Ende.
+ach_16	Fünf Wege
+ach_16_d	Sieh 5 verschiedene Enden.
+ach_17	Jedes Ende
+ach_17_d	Sieh alle Enden.
+ach_18	Schattenlos
+ach_18_d	Schließe ein Kapitel ab, ohne dich jemals zu verstecken.
+ach_19	Furchtlos
+ach_19_d	Beende das Spiel auf Wahnsinnig.
+ach_20	Akte geöffnet
+ach_20_d	Finde das Geheimnis der Cold Files.
+ach_21	Boss tot
+ach_21_d	Besiege den Robalien-Boss.
+p_stairs	Treppe benutzen
+stairsUp	Du bist ins Obergeschoss gestiegen.
+stairsDown	Du bist ins Erdgeschoss hinabgegangen.
+needVaultKey	Die stahlbeschlagene Tür ist verschlossen. Der Schlüssel ist nicht in diesem Stockwerk… er muss oben sein.
+it_kapi_v	SCHLÜSSEL ZUM TRESORRAUM
+it_kapi_v_d	Der schmale Schlüssel mit doppeltem Bart für die stahlbeschlagene Tür. Er lag in einem staubigen Möbelstück im Obergeschoss.
+it_bos_a	ZERBROCHENES SIEGEL
+it_bos_a_d	Die Hälfte eines zerbrochenen Wachssiegels mit einem Familienwappen.
+it_bos_b	VERBLICHENES FOTO
+it_bos_b_d	Die Gesichter sind verblasst. Nur ein Datum auf der Rückseite ist geblieben.
+it_bos_c	MORSCHE KERZE
+it_bos_c_d	Halb geschmolzen, riecht noch immer nach Talg.
+it_bos_d	ALTE MEDAILLE
+it_bos_d_d	Angelaufenes Messing. Die Inschrift ist unleserlich.
+it_bos_e	LEERES MEDIZINFLÄSCHCHEN
+it_bos_e_d	Das Etikett hat sich abgelöst. Drinnen haftet ein bitterer Geruch.
+it_bos_f	ZERRISSENER BRIEF
+it_bos_f_d	Nur eine Zeile ist lesbar: „Geh niemals die Treppe hinunter.“
+padw_title	CONTROLLER-EINRICHTUNG
+padw_btn	Controller-Einrichtung
+padw_none	Kein Controller gefunden. Schließe ihn per USB an (oder koppel ihn über Bluetooth) und öffne diesen Bildschirm erneut. Drücke nach dem Anschließen eine beliebige Taste am Controller.
+padw_esc	ESC / Zurück: verlassen
+padw_go	Jetzt ausführen
+padw_wait	Lass den Controller los und warte...
+padw_skip	Falls dein Controller das nicht hat: ENTER / SPACE / Klick zum Überspringen · ESC: abbrechen
+padw_done	Einrichtung abgeschlossen! Probiere jetzt die Sticks und Tasten aus.
+padw_hint	Controller erkannt, aber nicht zugeordnet: Einstellungen > Steuerung > Controller-Einrichtung
+padw_0	Drücke den LINKEN STICK (oder das Steuerkreuz) nach OBEN
+padw_1	Drücke den LINKEN STICK (oder das Steuerkreuz) nach RECHTS
+padw_2	Drücke den RECHTEN STICK nach OBEN (überspringen, falls nicht vorhanden)
+padw_3	Drücke den RECHTEN STICK nach RECHTS (überspringen, falls nicht vorhanden)
+padw_4	Drücke die Taste für LINKS DREHEN
+padw_5	Drücke die Taste für RECHTS DREHEN
+padw_6	Drücke die Taste für INTERAGIEREN / BESTÄTIGEN
+padw_7	Drücke die Taste für ZURÜCK / DUCKEN
+padw_8	Drücke die LAMPEN-Taste
+padw_9	Drücke die Taste für BATTERIE AUFFÜLLEN (überspringen, falls nicht vorhanden)
+padw_10	Drücke die RENN-Taste (überspringen, falls nicht vorhanden)
+padw_11	Drücke die PAUSE- / START-Taste
+padw_s0	INTERAGIEREN
+padw_s1	ZURÜCK
+padw_s2	X
+padw_s3	LAMPE
+padw_s4	BATTERIE
+padw_s5	RT1
+padw_s6	RENNEN
+padw_s7	START
+padw_s8	↑
+padw_s9	→
+padw_s10	↓
+padw_s11	←
+padw_s12	◄ DREHEN
+padw_s13	DREHEN ►
+noReturn	Ich setze keinen Fuß mehr dort hinein.
+cs_intro.0	Muhiddin|Muhsin, die Dorfbewohner sagen, wir sollen uns von dieser Villa fernhalten. Sie nennen sie verflucht.
+cs_intro.1	Muhsin|Flüche kümmern den Geldbeutel eines armen Mannes nicht, Muhiddin. Es heißt, drinnen liege ein Schatz.
+cs_intro.2	Ahmed|Wo ein Schatz ist, ist auch ein Wächter. Sogar der Wind flüstert in diesem Wald.
+cs_intro.3	Muhsin|Zündet die Laternen an. Heute Nacht kehren wir entweder reich zurück, oder gar nicht.
+cs_intro.4	Ahmed|Muhsin… hast du das gehört? Das war nicht der Wind.
+cs_intro.5	Muhsin|Still, und geh weiter. Ich bin direkt hinter dir.
+darkForest	Die Dunkelheit ist zu dicht. Ohne die drei Laternen komme ich nicht weiter.
+it_flint	FEUERSTEIN
+it_flint_d	Ein trockener Feuerstein mit scharfer Kante. Er funkt, wenn man ihn gegen Stahl schlägt.
+it_tinder	ZUNDER
+it_tinder_d	Ein trockenes, weiches Stück Zunder. Es fängt jeden Funken sofort.
+needFire	Ich habe nichts, um Feuer zu machen. Ich brauche Feuerstein und Zunder.
+loadSubCh6	Zerfallene Kirche
+loadSubCh7	Kohlengrube
+loadSubCh8	Verlassenes Krankenhaus
+loadSubCh9	Eishöhle
+loadSubCh10	Das Herz des Gulyabani
+ch5To6.0	Du hast die Höhle des Gulyabani verlassen, doch die Unterwelt endete dort nicht. Die Treppen führten tiefer, zu den Resten einer alten Kirche.
+ch5To6.1	Kaltes Mondlicht aus der Kuppel beleuchtete verstreute Kerzen. Diesmal war er auch schneller.
+ch6To7.0	Die Kirchenglocke läutete von selbst. Hinter einer zerbrochenen Tür stieg der Geruch von Kohle und Feuchtigkeit auf.
+ch6To7.1	Die Stollen wurden enger. In der Dunkelheit hörtest du seinen Atem.
+ch7To8.0	Am Ende der Grube war Licht, aber ein weißes, totes Licht. Der Flur eines verlassenen Krankenhauses lag vor dir.
+ch7To8.1	Hinter jeder Tür dasselbe Flüstern: „Du bist immer noch hier.“
+ch8To9.0	Aus dem Keller des Krankenhauses wehte kalter Wind. Die Wände waren gefroren, dein Atem wurde zu Nebel.
+ch8To9.1	Der Gulyabani hörte dich jetzt aus größerer Entfernung. Jeder Schritt hatte seinen Preis.
+ch9To10.0	Unter dem Eis schlug etwas: langsam, schwer, lebendig. Ein Herz.
+ch9To10.1	Das Haus des Gulyabani lag über diesem Ort. Nun stiegst du ein letztes Mal in sein Herz hinab.
