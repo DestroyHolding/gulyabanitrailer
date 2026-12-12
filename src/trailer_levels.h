@@ -14,7 +14,7 @@ static void buildTrailerScene(Game& g, int sc) {
         for (int y = 5; y <= 27; y++) { if (b.get(15, y) == 't') b.set(15, y, '0'); if (b.get(21, y) == 't') b.set(21, y, '0'); }
         lit(18, 12, PR_WELL, false);
         for (int y = 7; y <= 25; y += 6) { lit(16, y, PR_LANTERN, true); lit(20, y, PR_LANTERN, true); }
-        lit(18, 2, PR_CANDLES, true); lit(26, 20, PR_CART, false); lit(10, 11, PR_STONE, false); lit(27, 11, PR_STONE, false); lit(9, 15, PR_STONE, false);
+        lit(18, 2, PR_CANDLES, true); lit(18, 14, PR_CANDLES, true); lit(26, 20, PR_CART, false); lit(10, 11, PR_STONE, false); lit(27, 11, PR_STONE, false); lit(9, 15, PR_STONE, false);
         sx = 18.5f; sy = 26.5f;
     } else if (sc == 1) {     // UZUN SALON: sütunlar, mumlar, yan odalar, sonda büyük niş
         b.init(17, 44, '1'); b.rect(4, 3, 12, 41, '0');
